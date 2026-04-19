@@ -116,3 +116,44 @@ docker compose logs mysql
 # Complete Database Reset (Data Deletion)
 docker compose down -v
 ```
+
+---
+
+## Workload-Aware Index Lifecycle (Create/Drop)
+
+This project includes [workload_aware_index_manager.py](workload_aware_index_manager.py), a deterministic index manager that:
+
+- Parses recent SQL workload from [usage.sql](usage.sql)
+- Scores columns used in `JOIN`, `WHERE`, `GROUP BY`, `ORDER BY`
+- Applies write-penalty from `INSERT` / `UPDATE` / `DELETE` frequency
+- Creates missing high-benefit indexes
+- Drops low-value non-unique indexes (while preserving PK/unique/FK-supporting indexes)
+
+Install dependencies:
+
+```bash
+pip install mysql-connector-python python-dotenv
+```
+
+Preview actions (safe dry-run):
+
+```bash
+python workload_aware_index_manager.py --usage-file usage.sql
+```
+
+Execute actions in MySQL:
+
+```bash
+python workload_aware_index_manager.py --usage-file usage.sql --apply
+```
+
+Tune behavior:
+
+```bash
+python workload_aware_index_manager.py \
+  --usage-file usage.sql \
+  --min-score 6 \
+  --min-pair-hits 3 \
+  --write-penalty 0.5 \
+  --apply
+```
