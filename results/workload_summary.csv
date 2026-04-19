@@ -1,0 +1,5 @@
+workload_file,total_statements,successful_statements,failed_statements,total_time_seconds,average_statement_time_seconds
+analytical_queries.sql,101,100,1,319.127813,3.159681
+read_only_queries.sql,100,100,0,28.976623,0.289766
+transactional_queries.sql,393,301,92,1.382400,0.003518
+write_only_queries.sql,100,84,16,0.328667,0.003287
