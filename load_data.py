@@ -5,9 +5,9 @@ from dotenv import load_dotenv
 load_dotenv()
 
 conn = mysql.connector.connect(
-    host='127.0.0.1',
+    host=os.getenv("MYSQL_HOST"),
     port=3306,
-    user="root",
+    user=os.getenv("MYSQL_USER"),
     password=os.getenv("MYSQL_ROOT_PASSWORD"),
     database=os.getenv("MYSQL_DATABASE"),
     allow_local_infile=True
