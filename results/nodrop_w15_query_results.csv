@@ -1,0 +1,41 @@
+workload_file,statement_number,type,latency,rows,status,error,preview
+transactional_queries.sql,360,write,0.000604,0,success,,UPDATE orders SET o_totalprice = o_totalprice + 150.00 WHERE o_orderkey = 9300007
+transactional_queries.sql,361,other,0.000423,0,success,,COMMIT
+transactional_queries.sql,362,other,0.000435,0,success,,BEGIN
+transactional_queries.sql,363,write,0.001951,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,364,write,0.000572,1,success,,DELETE FROM orders WHERE o_orderkey = 9400001
+transactional_queries.sql,365,other,0.002590,0,success,,COMMIT
+transactional_queries.sql,366,other,0.000454,0,success,,BEGIN
+transactional_queries.sql,367,write,0.001048,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,368,write,0.000610,1,success,,DELETE FROM orders WHERE o_orderkey = 9400002
+transactional_queries.sql,369,other,0.002928,0,success,,COMMIT
+transactional_queries.sql,370,other,0.000265,0,success,,BEGIN
+transactional_queries.sql,371,write,0.000329,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,372,write,0.000713,1,success,,DELETE FROM orders WHERE o_orderkey = 9400003
+transactional_queries.sql,373,other,0.001357,0,success,,COMMIT
+transactional_queries.sql,374,other,0.000154,0,success,,BEGIN
+transactional_queries.sql,375,write,0.000277,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,376,write,0.000271,1,success,,DELETE FROM orders WHERE o_orderkey = 9400004
+transactional_queries.sql,377,other,0.001583,0,success,,COMMIT
+transactional_queries.sql,378,other,0.000173,0,success,,BEGIN
+transactional_queries.sql,379,write,0.000343,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,380,write,0.000221,1,success,,DELETE FROM orders WHERE o_orderkey = 9400005
+transactional_queries.sql,381,other,0.001276,0,success,,COMMIT
+transactional_queries.sql,382,other,0.000161,0,success,,BEGIN
+transactional_queries.sql,383,write,0.000994,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,384,write,0.000276,1,success,,DELETE FROM orders WHERE o_orderkey = 9400006
+transactional_queries.sql,385,other,0.002875,0,success,,COMMIT
+transactional_queries.sql,386,other,0.000149,0,success,,BEGIN
+transactional_queries.sql,387,write,0.000244,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,388,write,0.000209,1,success,,DELETE FROM orders WHERE o_orderkey = 9400007
+transactional_queries.sql,389,other,0.000979,0,success,,COMMIT
+transactional_queries.sql,390,other,0.000144,0,success,,BEGIN
+transactional_queries.sql,391,write,0.000516,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,392,write,0.000215,1,success,,DELETE FROM orders WHERE o_orderkey = 9400008
+transactional_queries.sql,393,other,0.001245,0,success,,COMMIT
+write_only_queries.sql,1,write,0.055557,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,2,write,0.001912,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,3,write,0.001610,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,4,write,0.005803,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,5,write,0.001166,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,6,write,0.000379,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("

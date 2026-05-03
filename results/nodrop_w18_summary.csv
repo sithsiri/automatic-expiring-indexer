@@ -1,0 +1,2 @@
+workload,total,success,fail,total_time,avg_time
+write_only_queries.sql,14,14,0,0.008064,0.000576

@@ -1,0 +1,41 @@
+workload_file,statement_number,type,latency,rows,status,error,preview
+transactional_queries.sql,200,write,0.001628,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 30.00 WHERE c_custkey = 1016
+transactional_queries.sql,201,write,0.000605,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 20.00 WHERE o_orderkey = 5016"
+transactional_queries.sql,202,other,0.002864,0,success,,COMMIT
+transactional_queries.sql,203,other,0.000333,0,success,,BEGIN
+transactional_queries.sql,204,write,0.000782,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 31.00 WHERE c_custkey = 1017
+transactional_queries.sql,205,write,0.000531,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 21.00 WHERE o_orderkey = 5017"
+transactional_queries.sql,206,other,0.003046,0,success,,COMMIT
+transactional_queries.sql,207,other,0.000299,0,success,,BEGIN
+transactional_queries.sql,208,write,0.000428,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 32.00 WHERE c_custkey = 1018
+transactional_queries.sql,209,write,0.000320,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 22.00 WHERE o_orderkey = 5018"
+transactional_queries.sql,210,other,0.001707,0,success,,COMMIT
+transactional_queries.sql,211,other,0.000220,0,success,,BEGIN
+transactional_queries.sql,212,write,0.000707,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 33.00 WHERE c_custkey = 1019
+transactional_queries.sql,213,write,0.000258,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 23.00 WHERE o_orderkey = 5019"
+transactional_queries.sql,214,other,0.004847,0,success,,COMMIT
+transactional_queries.sql,215,other,0.000203,0,success,,BEGIN
+transactional_queries.sql,216,write,0.000716,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 34.00 WHERE c_custkey = 1020
+transactional_queries.sql,217,write,0.000263,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 24.00 WHERE o_orderkey = 5020"
+transactional_queries.sql,218,other,0.000988,0,success,,COMMIT
+transactional_queries.sql,219,other,0.000153,0,success,,BEGIN
+transactional_queries.sql,220,error,,0,failed,1062 (23000): Duplicate entry '600001' for key 'supplier.PRIMARY',"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600001, 'Supp"
+transactional_queries.sql,221,error,,0,failed,1062 (23000): Duplicate entry '500001' for key 'part.PRIMARY',"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,222,error,,0,failed,1062 (23000): Duplicate entry '500001-600001' for key 'partsupp.PRIMARY',"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500001, 600001, 100, 40"
+transactional_queries.sql,223,other,0.000168,0,success,,COMMIT
+transactional_queries.sql,224,other,0.000162,0,success,,BEGIN
+transactional_queries.sql,225,error,,0,failed,1062 (23000): Duplicate entry '600002' for key 'supplier.PRIMARY',"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600002, 'Supp"
+transactional_queries.sql,226,error,,0,failed,1062 (23000): Duplicate entry '500002' for key 'part.PRIMARY',"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,227,error,,0,failed,1062 (23000): Duplicate entry '500002-600002' for key 'partsupp.PRIMARY',"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500002, 600002, 110, 42"
+transactional_queries.sql,228,other,0.000206,0,success,,COMMIT
+transactional_queries.sql,229,other,0.000182,0,success,,BEGIN
+transactional_queries.sql,230,error,,0,failed,1062 (23000): Duplicate entry '600003' for key 'supplier.PRIMARY',"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600003, 'Supp"
+transactional_queries.sql,231,error,,0,failed,1062 (23000): Duplicate entry '500003' for key 'part.PRIMARY',"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,232,error,,0,failed,1062 (23000): Duplicate entry '500003-600003' for key 'partsupp.PRIMARY',"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500003, 600003, 120, 44"
+transactional_queries.sql,233,other,0.000149,0,success,,COMMIT
+transactional_queries.sql,234,other,0.000163,0,success,,BEGIN
+transactional_queries.sql,235,error,,0,failed,1062 (23000): Duplicate entry '600004' for key 'supplier.PRIMARY',"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600004, 'Supp"
+transactional_queries.sql,236,error,,0,failed,1062 (23000): Duplicate entry '500004' for key 'part.PRIMARY',"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,237,error,,0,failed,1062 (23000): Duplicate entry '500004-600004' for key 'partsupp.PRIMARY',"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500004, 600004, 130, 46"
+transactional_queries.sql,238,other,0.000540,0,success,,COMMIT
+transactional_queries.sql,239,other,0.000155,0,success,,BEGIN

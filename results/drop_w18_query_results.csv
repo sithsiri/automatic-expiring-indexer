@@ -1,0 +1,15 @@
+workload_file,statement_number,type,latency,rows,status,error,preview
+write_only_queries.sql,87,write,0.000870,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty + 11, ps_supplycost = ps_supplycost + 2.50 WHERE ps_partkey = 3002 AND ps_"
+write_only_queries.sql,88,write,0.000537,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty + 12, ps_supplycost = ps_supplycost + 3.50 WHERE ps_partkey = 3003 AND ps_"
+write_only_queries.sql,89,write,0.000463,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty + 13, ps_supplycost = ps_supplycost + 4.50 WHERE ps_partkey = 3004 AND ps_"
+write_only_queries.sql,90,write,0.000431,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty + 14, ps_supplycost = ps_supplycost + 5.50 WHERE ps_partkey = 3005 AND ps_"
+write_only_queries.sql,91,write,0.000369,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty + 15, ps_supplycost = ps_supplycost + 6.50 WHERE ps_partkey = 3006 AND ps_"
+write_only_queries.sql,92,write,0.000371,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty + 16, ps_supplycost = ps_supplycost + 7.50 WHERE ps_partkey = 3007 AND ps_"
+write_only_queries.sql,93,write,0.000348,0,success,,DELETE FROM customer WHERE c_custkey = 2000001
+write_only_queries.sql,94,write,0.000316,0,success,,DELETE FROM customer WHERE c_custkey = 2000002
+write_only_queries.sql,95,write,0.000302,0,success,,DELETE FROM orders WHERE o_orderkey = 9100001
+write_only_queries.sql,96,write,0.000284,0,success,,DELETE FROM orders WHERE o_orderkey = 9100002
+write_only_queries.sql,97,write,0.000391,0,success,,DELETE FROM lineitem WHERE l_orderkey = 9200001 AND l_linenumber = 1
+write_only_queries.sql,98,write,0.000295,0,success,,DELETE FROM lineitem WHERE l_orderkey = 9200002 AND l_linenumber = 1
+write_only_queries.sql,99,write,0.000295,0,success,,DELETE FROM partsupp WHERE ps_partkey = 3001 AND ps_suppkey = 201
+write_only_queries.sql,100,write,0.000311,0,success,,DELETE FROM partsupp WHERE ps_partkey = 3002 AND ps_suppkey = 202

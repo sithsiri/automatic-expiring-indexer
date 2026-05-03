@@ -1,0 +1,41 @@
+workload_file,statement_number,type,latency,rows,status,error,preview
+transactional_queries.sql,160,write,0.003618,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 20.00 WHERE c_custkey = 1006
+transactional_queries.sql,161,write,0.000558,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 10.00 WHERE o_orderkey = 5006"
+transactional_queries.sql,162,other,0.003293,0,success,,COMMIT
+transactional_queries.sql,163,other,0.000312,0,success,,BEGIN
+transactional_queries.sql,164,write,0.000627,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 21.00 WHERE c_custkey = 1007
+transactional_queries.sql,165,write,0.000358,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 11.00 WHERE o_orderkey = 5007"
+transactional_queries.sql,166,other,0.001872,0,success,,COMMIT
+transactional_queries.sql,167,other,0.000234,0,success,,BEGIN
+transactional_queries.sql,168,write,0.000356,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 22.00 WHERE c_custkey = 1008
+transactional_queries.sql,169,write,0.000261,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 12.00 WHERE o_orderkey = 5008"
+transactional_queries.sql,170,other,0.002600,0,success,,COMMIT
+transactional_queries.sql,171,other,0.000180,0,success,,BEGIN
+transactional_queries.sql,172,write,0.000285,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 23.00 WHERE c_custkey = 1009
+transactional_queries.sql,173,write,0.000263,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 13.00 WHERE o_orderkey = 5009"
+transactional_queries.sql,174,other,0.002967,0,success,,COMMIT
+transactional_queries.sql,175,other,0.000226,0,success,,BEGIN
+transactional_queries.sql,176,write,0.003157,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 24.00 WHERE c_custkey = 1010
+transactional_queries.sql,177,write,0.000299,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 14.00 WHERE o_orderkey = 5010"
+transactional_queries.sql,178,other,0.005188,0,success,,COMMIT
+transactional_queries.sql,179,other,0.000206,0,success,,BEGIN
+transactional_queries.sql,180,write,0.000328,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 25.00 WHERE c_custkey = 1011
+transactional_queries.sql,181,write,0.000231,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 15.00 WHERE o_orderkey = 5011"
+transactional_queries.sql,182,other,0.001301,0,success,,COMMIT
+transactional_queries.sql,183,other,0.000245,0,success,,BEGIN
+transactional_queries.sql,184,write,0.000317,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 26.00 WHERE c_custkey = 1012
+transactional_queries.sql,185,write,0.000731,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 16.00 WHERE o_orderkey = 5012"
+transactional_queries.sql,186,other,0.001142,0,success,,COMMIT
+transactional_queries.sql,187,other,0.000217,0,success,,BEGIN
+transactional_queries.sql,188,write,0.002071,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 27.00 WHERE c_custkey = 1013
+transactional_queries.sql,189,write,0.000501,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 17.00 WHERE o_orderkey = 5013"
+transactional_queries.sql,190,other,0.001261,0,success,,COMMIT
+transactional_queries.sql,191,other,0.000200,0,success,,BEGIN
+transactional_queries.sql,192,write,0.000318,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 28.00 WHERE c_custkey = 1014
+transactional_queries.sql,193,write,0.000671,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 18.00 WHERE o_orderkey = 5014"
+transactional_queries.sql,194,other,0.002171,0,success,,COMMIT
+transactional_queries.sql,195,other,0.000302,0,success,,BEGIN
+transactional_queries.sql,196,write,0.000322,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 29.00 WHERE c_custkey = 1015
+transactional_queries.sql,197,write,0.000222,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 19.00 WHERE o_orderkey = 5015"
+transactional_queries.sql,198,other,0.001614,0,success,,COMMIT
+transactional_queries.sql,199,other,0.003595,0,success,,BEGIN

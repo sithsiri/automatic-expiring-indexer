@@ -157,3 +157,50 @@ python workload_aware_index_manager.py \
   --write-penalty 0.5 \
   --apply
 ```
+
+---
+
+## Windowed Index Updates & Controlled Drops
+
+Recent updates introduce a windowed workflow and an index drop feature to the index manager.
+
+- `--max-indices N`: Add this to `workload_aware_index_manager.py` to enable controlled dropping. Default is `-1` (no dropping). When set to a non-negative integer N, the manager will:
+  - Rank existing auto-created indexes (`idx_auto_*`) and newly eligible candidates by score.
+  - Keep the top N auto indexes (creating any kept-but-missing ones).
+  - Drop any other `idx_auto_*` indexes that don't fall into the top N.
+
+- New `run_queries.py` flags to support windowed execution:
+  - `--start-index`: zero-based absolute index of the first statement to run (default `0`).
+  - `--max-statements`: maximum number of statements to run in this invocation (default `-1` = all remaining).
+  - `--count-only`: print the total number of available statements and exit.
+
+Example — run the first 40 statements and build a usage file for that window:
+
+```bash
+python run_queries.py --label nodrop --start-index 0 --max-statements 40
+```
+
+Example — run the index manager in dropping mode keeping at most 5 auto-indexes:
+
+```bash
+python workload_aware_index_manager.py \
+  --usage-file usage_logs/nodrop_w1_usage.sql \
+  --apply --max-indices 5
+```
+
+- `pipeline.py` now runs a 3-step flow:
+  1. Baseline: full workload run (`python run_queries.py --label baseline`).
+  2. Windowed optimization (no-drop): runs the workload in windows (default 40 statements) and calls the index manager after each window without dropping indexes.
+  3. Windowed optimization (drop mode): same as step 2 but runs the index manager with `--max-indices 5` so older low-scoring auto-indexes are dropped as needed.
+
+To run the full pipeline (baseline → windowed no-drop → windowed drop):
+
+```bash
+python pipeline.py
+```
+
+You can change the per-window size by editing the `WINDOW_SIZE` constant in `pipeline.py` (default `40`).
+
+Notes:
+- The threshold behavior for creating candidate indexes remains unchanged (score >= 5 and skip primary-key columns).
+- The older `drop_indexes.py` script still exists; it will drop all `idx_auto_*` indexes unconditionally. Prefer the new `--max-indices` workflow for controlled dropping.

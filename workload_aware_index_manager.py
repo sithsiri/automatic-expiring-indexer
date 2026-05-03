@@ -65,6 +65,14 @@ class IndexAction:
     sql: str
     score: int
 
+
+@dataclass
+class DropAction:
+    table: str
+    index_name: str
+    sql: str
+    score: int
+
 # =========================
 # PARSER
 # =========================
@@ -118,23 +126,31 @@ def get_existing_indexes(conn):
 
     existing = set()
     primary_cols = set()
+    auto_indexes = []
+    auto_seen = set()
 
     for table, idx, col in cur.fetchall():
         existing.add((table, idx))
         if idx == "PRIMARY":
             primary_cols.add((table, col))
+        if idx.startswith("idx_auto_") and (table, idx) not in auto_seen:
+            auto_indexes.append((table, idx, col))
+            auto_seen.add((table, idx))
 
     cur.close()
-    return existing, primary_cols
+    return existing, primary_cols, auto_indexes
 
 # =========================
 # DECIDE INDEXES
 # =========================
-def decide_actions(table_scores, existing, primary_cols):
+def decide_actions(table_scores, existing, primary_cols, auto_indexes, max_indices):
     actions = []
+    drops = []
+    candidate_creates = []
 
     for table, cols in table_scores.items():
         for col, score in cols.items():
+            idx_name = f"idx_auto_{table}_{col}"
 
             if score < 5:
                 continue
@@ -143,21 +159,46 @@ def decide_actions(table_scores, existing, primary_cols):
                 print(f"⏭️ Skipping PK column: {table}.{col}")
                 continue
 
-            idx_name = f"idx_auto_{table}_{col}"
-
             if (table, idx_name) in existing:
                 print(f"⏭️ Already exists: {idx_name}")
                 continue
 
+            candidate_creates.append((table, col, score, idx_name))
+
+    if max_indices > -1:
+        ranked = []
+
+        for table, idx_name, col in auto_indexes:
+            score = table_scores.get(table, Counter()).get(col, 0)
+            ranked.append((score, table, idx_name))
+
+        for table, col, score, idx_name in candidate_creates:
+            ranked.append((score, table, idx_name))
+
+        ranked.sort(key=lambda row: (-row[0], row[1], row[2]))
+        keep_set = {(table, idx_name) for score, table, idx_name in ranked[:max_indices]}
+
+        for table, col, score, idx_name in candidate_creates:
+            if (table, idx_name) in keep_set:
+                sql = f"CREATE INDEX `{idx_name}` ON `{table}` (`{col}`)"
+                actions.append(IndexAction(table, idx_name, col, sql, score))
+
+        for table, idx_name, col in auto_indexes:
+            if (table, idx_name) not in keep_set:
+                score = table_scores.get(table, Counter()).get(col, 0)
+                sql = f"ALTER TABLE `{table}` DROP INDEX `{idx_name}`"
+                drops.append(DropAction(table, idx_name, sql, score))
+    else:
+        for table, col, score, idx_name in candidate_creates:
             sql = f"CREATE INDEX `{idx_name}` ON `{table}` (`{col}`)"
             actions.append(IndexAction(table, idx_name, col, sql, score))
 
-    return actions
+    return actions, drops
 
 # =========================
 # EXECUTION
 # =========================
-def execute(conn, actions):
+def execute(conn, actions, drops):
     cur = conn.cursor()
 
     for a in actions:
@@ -171,6 +212,14 @@ def execute(conn, actions):
                 print(f"❌ Error: {a.index_name} → {e}")
                 raise
 
+    for d in drops:
+        try:
+            cur.execute(d.sql)
+            print(f"🗑️ Dropped: {d.index_name}")
+        except mysql.connector.Error as e:
+            print(f"❌ Error: {d.index_name} → {e}")
+            raise
+
     conn.commit()
     cur.close()
 
@@ -181,6 +230,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--usage-file", required=True)
     parser.add_argument("--apply", action="store_true")
+    parser.add_argument("--max-indices", type=int, default=-1)
     args = parser.parse_args()
 
     statements = load_sql_statements(args.usage_file)
@@ -193,12 +243,28 @@ def main():
         database=os.getenv("MYSQL_DATABASE")
     )
 
-    existing, primary_cols = get_existing_indexes(conn)
-    actions = decide_actions(table_scores, existing, primary_cols)
+    existing, primary_cols, auto_indexes = get_existing_indexes(conn)
+    actions, drops = decide_actions(
+        table_scores,
+        existing,
+        primary_cols,
+        auto_indexes,
+        args.max_indices,
+    )
 
     print("\n======= INDEX PLAN =======")
-    for i, a in enumerate(actions, 1):
-        print(f"{i}. {a.sql} (score={a.score})")
+    if actions:
+        for i, a in enumerate(actions, 1):
+            print(f"{i}. {a.sql} (score={a.score})")
+    else:
+        print("(no index creates)")
+
+    if drops:
+        print("\n======= DROP PLAN =======")
+        for i, d in enumerate(drops, 1):
+            print(f"{i}. {d.sql} (score={d.score})")
+    else:
+        print("\n(no drops)")
 
     if not args.apply:
         print("\nDry run only")
@@ -206,7 +272,7 @@ def main():
         return
 
     print("\n======= APPLYING INDEXES =======")
-    execute(conn, actions)
+    execute(conn, actions, drops)
 
     conn.close()
     print("\n🎉 Done!")
