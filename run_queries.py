@@ -56,6 +56,20 @@ def read_sql_file(filepath):
         return f.read()
 
 
+def load_workload_statements():
+    statements = []
+    for file in DEFAULT_QUERY_FILES:
+        path = os.path.join(QUERIES_DIR, file)
+        if not os.path.exists(path):
+            continue
+
+        sql_text = read_sql_file(path)
+        for i, stmt in enumerate(split_sql_statements(sql_text), 1):
+            statements.append((file, i, stmt))
+
+    return statements
+
+
 def split_sql_statements(sql_text):
     statements = []
     current = []
@@ -112,62 +126,7 @@ def execute_statement(cursor, statement):
     return latency, count, stmt_type
 
 
-def run_workload_file(filepath, label, detailed_file, usage_file):
-    workload_name = Path(filepath).name
-    print(f"\nRunning: {workload_name} ({label})")
-
-    sql_text = read_sql_file(filepath)
-    statements = split_sql_statements(sql_text)
-
-    conn = get_connection()
-    cursor = conn.cursor()
-
-    success, fail = 0, 0
-    start_time = time.perf_counter()
-
-    with open(detailed_file, "a", newline="", encoding="utf-8") as df, \
-         open(usage_file, "a", encoding="utf-8") as uf:
-
-        writer = csv.writer(df)
-
-        for i, stmt in enumerate(statements, 1):
-            preview = preview_statement(stmt)
-
-            try:
-                latency, count, stmt_type = execute_statement(cursor, stmt)
-
-                writer.writerow([
-                    workload_name, i, stmt_type,
-                    f"{latency:.6f}", count,
-                    "success", "", preview
-                ])
-
-                # 🔥 THIS BUILDS usage.sql
-                uf.write(stmt.strip() + ";\n\n")
-
-                success += 1
-                print(f"  OK {i} | {latency:.4f}s")
-
-            except Exception as e:
-                conn.rollback()
-
-                writer.writerow([
-                    workload_name, i, "error",
-                    "", 0, "failed", str(e), preview
-                ])
-
-                fail += 1
-                print(f"  FAIL {i}")
-
-    conn.commit()
-    cursor.close()
-    conn.close()
-
-    total_time = time.perf_counter() - start_time
-    return len(statements), success, fail, total_time
-
-
-def run_all_workloads(label):
+def run_all_workloads(label, start_index=0, max_statements=-1):
     ensure_dirs()
 
     detailed, summary, usage = get_result_files(label)
@@ -185,21 +144,103 @@ def run_all_workloads(label):
     # reset usage file
     open(usage, "w").close()
 
-    for file in DEFAULT_QUERY_FILES:
-        path = os.path.join(QUERIES_DIR, file)
-        if not os.path.exists(path):
-            continue
+    all_statements = load_workload_statements()
+    total_available = len(all_statements)
 
-        total, success, fail, total_time = run_workload_file(
-            path, label, detailed, usage
-        )
+    if start_index < 0:
+        start_index = 0
 
-        with open(summary, "a", newline="", encoding="utf-8") as sf:
-            writer = csv.writer(sf)
+    if max_statements > -1:
+        end_index = min(total_available, start_index + max_statements)
+    else:
+        end_index = total_available
+
+    window = all_statements[start_index:end_index]
+
+    if not window:
+        print(f"\nNo statements to run for ({label}).")
+        print(f"Usage file → {usage}")
+        return
+
+    print(
+        f"\nRunning {len(window)} of {total_available} statements "
+        f"(start={start_index}, end={end_index}) ({label})"
+    )
+
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    success = 0
+    fail = 0
+    workload_stats = {}
+
+    with open(detailed, "a", newline="", encoding="utf-8") as df, \
+         open(usage, "a", encoding="utf-8") as uf:
+
+        writer = csv.writer(df)
+
+        for workload_name, stmt_number, stmt in window:
+            preview = preview_statement(stmt)
+
+            try:
+                latency, count, stmt_type = execute_statement(cursor, stmt)
+
+                writer.writerow([
+                    workload_name, stmt_number, stmt_type,
+                    f"{latency:.6f}", count,
+                    "success", "", preview
+                ])
+
+                uf.write(stmt.strip() + ";\n\n")
+
+                stats = workload_stats.setdefault(workload_name, {
+                    "total": 0,
+                    "success": 0,
+                    "fail": 0,
+                    "total_time": 0.0,
+                })
+                stats["total"] += 1
+                stats["success"] += 1
+                stats["total_time"] += latency
+
+                success += 1
+                print(f"  OK {workload_name} #{stmt_number} | {latency:.4f}s")
+
+            except Exception as e:
+                conn.rollback()
+
+                writer.writerow([
+                    workload_name, stmt_number, "error",
+                    "", 0, "failed", str(e), preview
+                ])
+
+                stats = workload_stats.setdefault(workload_name, {
+                    "total": 0,
+                    "success": 0,
+                    "fail": 0,
+                    "total_time": 0.0,
+                })
+                stats["total"] += 1
+                stats["fail"] += 1
+
+                fail += 1
+                print(f"  FAIL {workload_name} #{stmt_number}")
+
+    conn.commit()
+    cursor.close()
+    conn.close()
+
+    with open(summary, "a", newline="", encoding="utf-8") as sf:
+        writer = csv.writer(sf)
+        for workload_name, stats in workload_stats.items():
+            avg_time = stats["total_time"] / stats["total"] if stats["total"] else 0
             writer.writerow([
-                file, total, success, fail,
-                f"{total_time:.6f}",
-                f"{total_time/total:.6f}"
+                workload_name,
+                stats["total"],
+                stats["success"],
+                stats["fail"],
+                f"{stats['total_time']:.6f}",
+                f"{avg_time:.6f}",
             ])
 
     print(f"\nDone ({label})")
@@ -209,6 +250,16 @@ def run_all_workloads(label):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--label", default="baseline")
+    parser.add_argument("--start-index", type=int, default=0)
+    parser.add_argument("--max-statements", type=int, default=-1)
+    parser.add_argument("--count-only", action="store_true")
     args = parser.parse_args()
 
-    run_all_workloads(args.label)
+    if args.count_only:
+        print(len(load_workload_statements()))
+    else:
+        run_all_workloads(
+            args.label,
+            start_index=args.start_index,
+            max_statements=args.max_statements,
+        )

@@ -1,0 +1,2 @@
+workload,total,success,fail,total_time,avg_time
+transactional_queries.sql,40,28,12,0.018262,0.000457

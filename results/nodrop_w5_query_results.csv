@@ -1,0 +1,41 @@
+workload_file,statement_number,type,latency,rows,status,error,preview
+read_only_queries.sql,60,read,0.000985,1,success,,"SELECT s_suppkey, s_name, s_address, s_phone, s_acctbal FROM supplier WHERE s_suppkey = 210"
+read_only_queries.sql,61,read,0.001107,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3001"
+read_only_queries.sql,62,read,0.000490,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3002"
+read_only_queries.sql,63,read,0.000376,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3003"
+read_only_queries.sql,64,read,0.000192,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3004"
+read_only_queries.sql,65,read,0.000169,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3005"
+read_only_queries.sql,66,read,0.000171,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3006"
+read_only_queries.sql,67,read,0.000416,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3007"
+read_only_queries.sql,68,read,0.000714,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3008"
+read_only_queries.sql,69,read,0.000362,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3009"
+read_only_queries.sql,70,read,0.000152,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3010"
+read_only_queries.sql,71,read,0.055366,6000,success,,"SELECT c.c_custkey, c.c_name, n.n_name FROM customer c JOIN nation n ON c.c_nationkey = n.n_nationkey WHERE n.n_name = '"
+read_only_queries.sql,72,read,0.017428,6021,success,,"SELECT c.c_custkey, c.c_name, n.n_name FROM customer c JOIN nation n ON c.c_nationkey = n.n_nationkey WHERE n.n_name = '"
+read_only_queries.sql,73,read,0.014536,6101,success,,"SELECT c.c_custkey, c.c_name, n.n_name FROM customer c JOIN nation n ON c.c_nationkey = n.n_nationkey WHERE n.n_name = '"
+read_only_queries.sql,74,read,0.011144,5949,success,,"SELECT c.c_custkey, c.c_name, n.n_name FROM customer c JOIN nation n ON c.c_nationkey = n.n_nationkey WHERE n.n_name = '"
+read_only_queries.sql,75,read,0.010409,5983,success,,"SELECT c.c_custkey, c.c_name, n.n_name FROM customer c JOIN nation n ON c.c_nationkey = n.n_nationkey WHERE n.n_name = '"
+read_only_queries.sql,76,read,0.025580,1958,success,,"SELECT s.s_suppkey, s.s_name, r.r_name FROM supplier s JOIN nation n ON s.s_nationkey = n.n_nationkey JOIN region r ON n"
+read_only_queries.sql,77,read,0.002752,2039,success,,"SELECT s.s_suppkey, s.s_name, r.r_name FROM supplier s JOIN nation n ON s.s_nationkey = n.n_nationkey JOIN region r ON n"
+read_only_queries.sql,78,read,0.004535,2006,success,,"SELECT s.s_suppkey, s.s_name, r.r_name FROM supplier s JOIN nation n ON s.s_nationkey = n.n_nationkey JOIN region r ON n"
+read_only_queries.sql,79,read,0.004848,1989,success,,"SELECT s.s_suppkey, s.s_name, r.r_name FROM supplier s JOIN nation n ON s.s_nationkey = n.n_nationkey JOIN region r ON n"
+read_only_queries.sql,80,read,0.002877,2023,success,,"SELECT s.s_suppkey, s.s_name, r.r_name FROM supplier s JOIN nation n ON s.s_nationkey = n.n_nationkey JOIN region r ON n"
+read_only_queries.sql,81,read,0.404053,1,success,,SELECT COUNT(*) AS line_count FROM lineitem WHERE l_shipmode = 'AIR'
+read_only_queries.sql,82,read,0.000704,1,success,,SELECT COUNT(*) AS line_count FROM lineitem WHERE l_shipmode = 'AIR REG'
+read_only_queries.sql,83,read,0.390651,1,success,,SELECT COUNT(*) AS line_count FROM lineitem WHERE l_shipmode = 'MAIL'
+read_only_queries.sql,84,read,0.317523,1,success,,SELECT COUNT(*) AS line_count FROM lineitem WHERE l_shipmode = 'RAIL'
+read_only_queries.sql,85,read,0.339585,1,success,,SELECT COUNT(*) AS line_count FROM lineitem WHERE l_shipmode = 'SHIP'
+read_only_queries.sql,86,read,0.295789,1,success,,SELECT COUNT(*) AS line_count FROM lineitem WHERE l_shipmode = 'TRUCK'
+read_only_queries.sql,87,read,0.309758,1,success,,SELECT COUNT(*) AS line_count FROM lineitem WHERE l_shipmode = 'FOB'
+read_only_queries.sql,88,read,0.132536,29754,success,,"SELECT c_custkey, c_name, c_acctbal FROM customer WHERE c_mktsegment = 'AUTOMOBILE' ORDER BY c_acctbal DESC, c_custkey"
+read_only_queries.sql,89,read,0.045934,30145,success,,"SELECT c_custkey, c_name, c_acctbal FROM customer WHERE c_mktsegment = 'BUILDING' ORDER BY c_acctbal DESC, c_custkey"
+read_only_queries.sql,90,read,0.059297,29975,success,,"SELECT c_custkey, c_name, c_acctbal FROM customer WHERE c_mktsegment = 'FURNITURE' ORDER BY c_acctbal DESC, c_custkey"
+read_only_queries.sql,91,read,0.045666,30194,success,,"SELECT c_custkey, c_name, c_acctbal FROM customer WHERE c_mktsegment = 'HOUSEHOLD' ORDER BY c_acctbal DESC, c_custkey"
+read_only_queries.sql,92,read,0.051689,29952,success,,"SELECT c_custkey, c_name, c_acctbal FROM customer WHERE c_mktsegment = 'MACHINERY' ORDER BY c_acctbal DESC, c_custkey"
+read_only_queries.sql,93,read,0.011334,9,success,,"SELECT o_orderkey, o_orderdate, o_totalprice FROM orders WHERE o_custkey = 1001 ORDER BY o_orderdate DESC"
+read_only_queries.sql,94,read,0.000564,0,success,,"SELECT l_linenumber, l_partkey, l_suppkey, l_quantity, l_extendedprice FROM lineitem WHERE l_orderkey = 5001 ORDER BY l_"
+read_only_queries.sql,95,read,0.000531,4,success,,"SELECT ps_suppkey, ps_availqty, ps_supplycost FROM partsupp WHERE ps_partkey = 3001 ORDER BY ps_supplycost"
+read_only_queries.sql,96,read,0.071863,5057,success,,"SELECT p_partkey, p_name, p_brand, p_retailprice FROM part WHERE p_container = 'SM BOX' ORDER BY p_retailprice DESC"
+read_only_queries.sql,97,read,0.005499,1311,success,,"SELECT p_partkey, p_name, p_size, p_retailprice FROM part WHERE p_type = 'PROMO POLISHED COPPER' ORDER BY p_size, p_part"
+read_only_queries.sql,98,read,1.671993,300343,success,,"SELECT o_orderkey, o_custkey, o_totalprice FROM orders WHERE o_orderpriority = '1-URGENT' ORDER BY o_totalprice DESC"
+read_only_queries.sql,99,read,0.052892,13692,success,,"SELECT c_custkey, c_name, c_acctbal FROM customer WHERE c_acctbal < 0 ORDER BY c_acctbal"

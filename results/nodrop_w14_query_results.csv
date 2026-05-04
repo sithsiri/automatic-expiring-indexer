@@ -1,0 +1,41 @@
+workload_file,statement_number,type,latency,rows,status,error,preview
+transactional_queries.sql,320,write,0.002005,1,success,,UPDATE supplier SET s_acctbal = s_acctbal + 16.00 WHERE s_suppkey = 207
+transactional_queries.sql,321,other,0.004866,0,success,,COMMIT
+transactional_queries.sql,322,other,0.009102,0,success,,BEGIN
+transactional_queries.sql,323,write,0.000711,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty - 9, ps_supplycost = ps_supplycost + 7.75 WHERE ps_partkey = 3008 AND ps_s"
+transactional_queries.sql,324,write,0.000522,1,success,,UPDATE supplier SET s_acctbal = s_acctbal + 17.00 WHERE s_suppkey = 208
+transactional_queries.sql,325,other,0.003539,0,success,,COMMIT
+transactional_queries.sql,326,other,0.000359,0,success,,BEGIN
+transactional_queries.sql,327,write,0.001865,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty - 10, ps_supplycost = ps_supplycost + 8.75 WHERE ps_partkey = 3009 AND ps_"
+transactional_queries.sql,328,write,0.000393,1,success,,UPDATE supplier SET s_acctbal = s_acctbal + 18.00 WHERE s_suppkey = 209
+transactional_queries.sql,329,other,0.001765,0,success,,COMMIT
+transactional_queries.sql,330,other,0.000351,0,success,,BEGIN
+transactional_queries.sql,331,write,0.001611,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty - 11, ps_supplycost = ps_supplycost + 9.75 WHERE ps_partkey = 3010 AND ps_"
+transactional_queries.sql,332,write,0.000336,1,success,,UPDATE supplier SET s_acctbal = s_acctbal + 19.00 WHERE s_suppkey = 210
+transactional_queries.sql,333,other,0.004063,0,success,,COMMIT
+transactional_queries.sql,334,other,0.000179,0,success,,BEGIN
+transactional_queries.sql,335,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,336,write,0.000239,0,success,,UPDATE orders SET o_totalprice = o_totalprice + 90.00 WHERE o_orderkey = 9300001
+transactional_queries.sql,337,other,0.000165,0,success,,COMMIT
+transactional_queries.sql,338,other,0.000197,0,success,,BEGIN
+transactional_queries.sql,339,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,340,write,0.000226,0,success,,UPDATE orders SET o_totalprice = o_totalprice + 100.00 WHERE o_orderkey = 9300002
+transactional_queries.sql,341,other,0.000165,0,success,,COMMIT
+transactional_queries.sql,342,other,0.000145,0,success,,BEGIN
+transactional_queries.sql,343,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,344,write,0.000208,0,success,,UPDATE orders SET o_totalprice = o_totalprice + 110.00 WHERE o_orderkey = 9300003
+transactional_queries.sql,345,other,0.001099,0,success,,COMMIT
+transactional_queries.sql,346,other,0.000193,0,success,,BEGIN
+transactional_queries.sql,347,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,348,write,0.000161,0,success,,UPDATE orders SET o_totalprice = o_totalprice + 120.00 WHERE o_orderkey = 9300004
+transactional_queries.sql,349,other,0.000151,0,success,,COMMIT
+transactional_queries.sql,350,other,0.000132,0,success,,BEGIN
+transactional_queries.sql,351,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,352,write,0.001455,0,success,,UPDATE orders SET o_totalprice = o_totalprice + 130.00 WHERE o_orderkey = 9300005
+transactional_queries.sql,353,other,0.000255,0,success,,COMMIT
+transactional_queries.sql,354,other,0.001297,0,success,,BEGIN
+transactional_queries.sql,355,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,356,write,0.000242,0,success,,UPDATE orders SET o_totalprice = o_totalprice + 140.00 WHERE o_orderkey = 9300006
+transactional_queries.sql,357,other,0.000189,0,success,,COMMIT
+transactional_queries.sql,358,other,0.000170,0,success,,BEGIN
+transactional_queries.sql,359,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"

@@ -1,0 +1,695 @@
+analytical_queries.sql,1,read,35.863247,25,success,,"SELECT n.n_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN orders o ON c.c_custkey = o"
+analytical_queries.sql,2,read,20.727127,25,success,,"SELECT n.n_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN orders o ON c.c_custkey = o"
+analytical_queries.sql,3,read,12.011427,25,success,,"SELECT n.n_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN orders o ON c.c_custkey = o"
+analytical_queries.sql,4,read,12.295131,25,success,,"SELECT n.n_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN orders o ON c.c_custkey = o"
+analytical_queries.sql,5,read,13.970108,25,success,,"SELECT n.n_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN orders o ON c.c_custkey = o"
+analytical_queries.sql,6,read,13.904253,5,success,,"SELECT r.r_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM region r JOIN nation n ON r.r_regionkey = n"
+analytical_queries.sql,7,read,13.741232,5,success,,"SELECT r.r_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM region r JOIN nation n ON r.r_regionkey = n"
+analytical_queries.sql,8,read,12.720297,5,success,,"SELECT r.r_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM region r JOIN nation n ON r.r_regionkey = n"
+analytical_queries.sql,9,read,11.612103,5,success,,"SELECT r.r_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM region r JOIN nation n ON r.r_regionkey = n"
+analytical_queries.sql,10,read,10.846673,5,success,,"SELECT r.r_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM region r JOIN nation n ON r.r_regionkey = n"
+analytical_queries.sql,11,read,4.419583,25,success,,"SELECT c.c_mktsegment, n.n_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN nation n ON"
+analytical_queries.sql,12,read,5.328183,25,success,,"SELECT c.c_mktsegment, n.n_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN nation n ON"
+analytical_queries.sql,13,read,4.584525,25,success,,"SELECT c.c_mktsegment, n.n_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN nation n ON"
+analytical_queries.sql,14,read,4.286275,25,success,,"SELECT c.c_mktsegment, n.n_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN nation n ON"
+analytical_queries.sql,15,read,4.216341,25,success,,"SELECT c.c_mktsegment, n.n_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN nation n ON"
+analytical_queries.sql,16,read,2.232529,12,success,,"SELECT MONTH(o.o_orderdate) AS order_month, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN li"
+analytical_queries.sql,17,read,1.897695,12,success,,"SELECT MONTH(o.o_orderdate) AS order_month, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN li"
+analytical_queries.sql,18,read,1.519018,12,success,,"SELECT MONTH(o.o_orderdate) AS order_month, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN li"
+analytical_queries.sql,19,read,1.607259,12,success,,"SELECT MONTH(o.o_orderdate) AS order_month, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN li"
+analytical_queries.sql,20,read,1.855433,12,success,,"SELECT MONTH(o.o_orderdate) AS order_month, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN li"
+analytical_queries.sql,21,read,1.822508,12,success,,"SELECT MONTH(o.o_orderdate) AS order_month, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN li"
+analytical_queries.sql,22,read,1.563742,8,success,,"SELECT MONTH(o.o_orderdate) AS order_month, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN li"
+analytical_queries.sql,23,read,1.466798,4,success,,"SELECT QUARTER(o.o_orderdate) AS qtr, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN lineitem"
+analytical_queries.sql,24,read,1.396656,4,success,,"SELECT QUARTER(o.o_orderdate) AS qtr, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN lineitem"
+analytical_queries.sql,25,read,1.256108,4,success,,"SELECT QUARTER(o.o_orderdate) AS qtr, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN lineitem"
+analytical_queries.sql,26,read,1.388620,4,success,,"SELECT QUARTER(o.o_orderdate) AS qtr, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN lineitem"
+analytical_queries.sql,27,read,1.582047,4,success,,"SELECT QUARTER(o.o_orderdate) AS qtr, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN lineitem"
+analytical_queries.sql,28,read,1.351848,4,success,,"SELECT QUARTER(o.o_orderdate) AS qtr, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN lineitem"
+analytical_queries.sql,29,read,1.265441,3,success,,"SELECT QUARTER(o.o_orderdate) AS qtr, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN lineitem"
+analytical_queries.sql,30,read,1.535295,1,success,,"SELECT l.l_shipmode, COUNT(*) AS shipment_count, AVG(l.l_discount) AS avg_discount, AVG(l.l_tax) AS avg_tax, SUM(l.l_ext"
+analytical_queries.sql,31,read,1.435300,0,success,,"SELECT l.l_shipmode, COUNT(*) AS shipment_count, AVG(l.l_discount) AS avg_discount, AVG(l.l_tax) AS avg_tax, SUM(l.l_ext"
+analytical_queries.sql,32,read,1.595312,1,success,,"SELECT l.l_shipmode, COUNT(*) AS shipment_count, AVG(l.l_discount) AS avg_discount, AVG(l.l_tax) AS avg_tax, SUM(l.l_ext"
+analytical_queries.sql,33,read,1.756694,1,success,,"SELECT l.l_shipmode, COUNT(*) AS shipment_count, AVG(l.l_discount) AS avg_discount, AVG(l.l_tax) AS avg_tax, SUM(l.l_ext"
+analytical_queries.sql,34,read,1.566596,1,success,,"SELECT l.l_shipmode, COUNT(*) AS shipment_count, AVG(l.l_discount) AS avg_discount, AVG(l.l_tax) AS avg_tax, SUM(l.l_ext"
+analytical_queries.sql,35,read,1.822996,1,success,,"SELECT l.l_shipmode, COUNT(*) AS shipment_count, AVG(l.l_discount) AS avg_discount, AVG(l.l_tax) AS avg_tax, SUM(l.l_ext"
+analytical_queries.sql,36,read,1.680257,1,success,,"SELECT l.l_shipmode, COUNT(*) AS shipment_count, AVG(l.l_discount) AS avg_discount, AVG(l.l_tax) AS avg_tax, SUM(l.l_ext"
+analytical_queries.sql,37,read,2.060586,1,success,,"SELECT c.c_mktsegment, COUNT(DISTINCT o.o_orderkey) AS order_count, AVG(o.o_totalprice) AS avg_order_value, MAX(o.o_tota"
+analytical_queries.sql,38,read,1.942252,1,success,,"SELECT c.c_mktsegment, COUNT(DISTINCT o.o_orderkey) AS order_count, AVG(o.o_totalprice) AS avg_order_value, MAX(o.o_tota"
+analytical_queries.sql,39,read,2.111909,1,success,,"SELECT c.c_mktsegment, COUNT(DISTINCT o.o_orderkey) AS order_count, AVG(o.o_totalprice) AS avg_order_value, MAX(o.o_tota"
+analytical_queries.sql,40,read,1.919348,1,success,,"SELECT c.c_mktsegment, COUNT(DISTINCT o.o_orderkey) AS order_count, AVG(o.o_totalprice) AS avg_order_value, MAX(o.o_tota"
+analytical_queries.sql,41,read,1.882908,1,success,,"SELECT c.c_mktsegment, COUNT(DISTINCT o.o_orderkey) AS order_count, AVG(o.o_totalprice) AS avg_order_value, MAX(o.o_tota"
+analytical_queries.sql,42,error,,0,failed,1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'FETCH FIRST 15 ROWS ONLY' at line 10,"SELECT c.c_custkey, c.c_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN orders o ON c."
+analytical_queries.sql,43,read,15.167055,15,success,,"SELECT c.c_custkey, c.c_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN orders o ON c."
+analytical_queries.sql,44,read,12.564907,15,success,,"SELECT c.c_custkey, c.c_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN orders o ON c."
+analytical_queries.sql,45,read,11.863580,15,success,,"SELECT c.c_custkey, c.c_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN orders o ON c."
+analytical_queries.sql,46,read,11.491818,15,success,,"SELECT c.c_custkey, c.c_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN orders o ON c."
+analytical_queries.sql,47,read,11.616605,15,success,,"SELECT c.c_custkey, c.c_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN orders o ON c."
+analytical_queries.sql,48,read,12.678069,15,success,,"SELECT c.c_custkey, c.c_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN orders o ON c."
+analytical_queries.sql,49,read,10.036136,15,success,,"SELECT c.c_custkey, c.c_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM customer c JOIN orders o ON c."
+analytical_queries.sql,50,read,2.009435,10,success,,"SELECT s.s_suppkey, s.s_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM supplier s JOIN lineitem l ON "
+analytical_queries.sql,51,read,1.832172,10,success,,"SELECT s.s_suppkey, s.s_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM supplier s JOIN lineitem l ON "
+analytical_queries.sql,52,read,1.890445,10,success,,"SELECT s.s_suppkey, s.s_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM supplier s JOIN lineitem l ON "
+analytical_queries.sql,53,read,2.160765,10,success,,"SELECT s.s_suppkey, s.s_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM supplier s JOIN lineitem l ON "
+analytical_queries.sql,54,read,2.486127,10,success,,"SELECT s.s_suppkey, s.s_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM supplier s JOIN lineitem l ON "
+analytical_queries.sql,55,read,1.920085,10,success,,"SELECT s.s_suppkey, s.s_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM supplier s JOIN lineitem l ON "
+analytical_queries.sql,56,read,1.500287,10,success,,"SELECT s.s_suppkey, s.s_name, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM supplier s JOIN lineitem l ON "
+analytical_queries.sql,57,read,2.033229,1,success,,"SELECT p.p_container, COUNT(*) AS supply_links, AVG(ps.ps_supplycost) AS avg_supplycost, MIN(ps.ps_supplycost) AS min_su"
+analytical_queries.sql,58,read,0.508003,1,success,,"SELECT p.p_container, COUNT(*) AS supply_links, AVG(ps.ps_supplycost) AS avg_supplycost, MIN(ps.ps_supplycost) AS min_su"
+analytical_queries.sql,59,read,0.195544,1,success,,"SELECT p.p_container, COUNT(*) AS supply_links, AVG(ps.ps_supplycost) AS avg_supplycost, MIN(ps.ps_supplycost) AS min_su"
+analytical_queries.sql,60,read,0.122849,1,success,,"SELECT p.p_container, COUNT(*) AS supply_links, AVG(ps.ps_supplycost) AS avg_supplycost, MIN(ps.ps_supplycost) AS min_su"
+analytical_queries.sql,61,read,0.097948,1,success,,"SELECT p.p_container, COUNT(*) AS supply_links, AVG(ps.ps_supplycost) AS avg_supplycost, MIN(ps.ps_supplycost) AS min_su"
+analytical_queries.sql,62,read,0.089469,1,success,,"SELECT p.p_container, COUNT(*) AS supply_links, AVG(ps.ps_supplycost) AS avg_supplycost, MIN(ps.ps_supplycost) AS min_su"
+analytical_queries.sql,63,read,0.085921,1,success,,"SELECT p.p_container, COUNT(*) AS supply_links, AVG(ps.ps_supplycost) AS avg_supplycost, MIN(ps.ps_supplycost) AS min_su"
+analytical_queries.sql,64,read,0.086126,1,success,,"SELECT p.p_container, COUNT(*) AS supply_links, AVG(ps.ps_supplycost) AS avg_supplycost, MIN(ps.ps_supplycost) AS min_su"
+analytical_queries.sql,65,read,0.083185,1,success,,"SELECT p.p_container, COUNT(*) AS supply_links, AVG(ps.ps_supplycost) AS avg_supplycost, MIN(ps.ps_supplycost) AS min_su"
+analytical_queries.sql,66,read,0.084678,1,success,,"SELECT p.p_container, COUNT(*) AS supply_links, AVG(ps.ps_supplycost) AS avg_supplycost, MIN(ps.ps_supplycost) AS min_su"
+analytical_queries.sql,67,read,1.545790,1,success,,"SELECT p.p_type, COUNT(*) AS line_count, AVG(l.l_quantity) AS avg_qty, SUM(l.l_extendedprice * (1 - l.l_discount)) AS re"
+analytical_queries.sql,68,read,0.825634,1,success,,"SELECT p.p_type, COUNT(*) AS line_count, AVG(l.l_quantity) AS avg_qty, SUM(l.l_extendedprice * (1 - l.l_discount)) AS re"
+analytical_queries.sql,69,read,0.685550,1,success,,"SELECT p.p_type, COUNT(*) AS line_count, AVG(l.l_quantity) AS avg_qty, SUM(l.l_extendedprice * (1 - l.l_discount)) AS re"
+analytical_queries.sql,70,read,0.512970,1,success,,"SELECT p.p_type, COUNT(*) AS line_count, AVG(l.l_quantity) AS avg_qty, SUM(l.l_extendedprice * (1 - l.l_discount)) AS re"
+analytical_queries.sql,71,read,0.489350,1,success,,"SELECT p.p_type, COUNT(*) AS line_count, AVG(l.l_quantity) AS avg_qty, SUM(l.l_extendedprice * (1 - l.l_discount)) AS re"
+analytical_queries.sql,72,read,0.604693,1,success,,"SELECT p.p_type, COUNT(*) AS line_count, AVG(l.l_quantity) AS avg_qty, SUM(l.l_extendedprice * (1 - l.l_discount)) AS re"
+analytical_queries.sql,73,read,0.488945,1,success,,"SELECT p.p_type, COUNT(*) AS line_count, AVG(l.l_quantity) AS avg_qty, SUM(l.l_extendedprice * (1 - l.l_discount)) AS re"
+analytical_queries.sql,74,read,0.535405,1,success,,"SELECT p.p_type, COUNT(*) AS line_count, AVG(l.l_quantity) AS avg_qty, SUM(l.l_extendedprice * (1 - l.l_discount)) AS re"
+analytical_queries.sql,75,read,0.608052,1,success,,"SELECT p.p_type, COUNT(*) AS line_count, AVG(l.l_quantity) AS avg_qty, SUM(l.l_extendedprice * (1 - l.l_discount)) AS re"
+analytical_queries.sql,76,read,0.533826,1,success,,"SELECT p.p_type, COUNT(*) AS line_count, AVG(l.l_quantity) AS avg_qty, SUM(l.l_extendedprice * (1 - l.l_discount)) AS re"
+analytical_queries.sql,77,read,2.321918,1,success,,"SELECT p.p_brand, COUNT(DISTINCT l.l_orderkey) AS order_count, SUM(l.l_quantity) AS total_qty, SUM(l.l_extendedprice * ("
+analytical_queries.sql,78,read,2.067326,1,success,,"SELECT p.p_brand, COUNT(DISTINCT l.l_orderkey) AS order_count, SUM(l.l_quantity) AS total_qty, SUM(l.l_extendedprice * ("
+analytical_queries.sql,79,read,2.204989,1,success,,"SELECT p.p_brand, COUNT(DISTINCT l.l_orderkey) AS order_count, SUM(l.l_quantity) AS total_qty, SUM(l.l_extendedprice * ("
+analytical_queries.sql,80,read,2.091154,1,success,,"SELECT p.p_brand, COUNT(DISTINCT l.l_orderkey) AS order_count, SUM(l.l_quantity) AS total_qty, SUM(l.l_extendedprice * ("
+analytical_queries.sql,81,read,2.136762,1,success,,"SELECT p.p_brand, COUNT(DISTINCT l.l_orderkey) AS order_count, SUM(l.l_quantity) AS total_qty, SUM(l.l_extendedprice * ("
+analytical_queries.sql,82,read,2.289595,1,success,,"SELECT p.p_brand, COUNT(DISTINCT l.l_orderkey) AS order_count, SUM(l.l_quantity) AS total_qty, SUM(l.l_extendedprice * ("
+analytical_queries.sql,83,read,2.010205,1,success,,"SELECT p.p_brand, COUNT(DISTINCT l.l_orderkey) AS order_count, SUM(l.l_quantity) AS total_qty, SUM(l.l_extendedprice * ("
+analytical_queries.sql,84,read,2.069310,1,success,,"SELECT p.p_brand, COUNT(DISTINCT l.l_orderkey) AS order_count, SUM(l.l_quantity) AS total_qty, SUM(l.l_extendedprice * ("
+analytical_queries.sql,85,read,2.109131,1,success,,"SELECT p.p_brand, COUNT(DISTINCT l.l_orderkey) AS order_count, SUM(l.l_quantity) AS total_qty, SUM(l.l_extendedprice * ("
+analytical_queries.sql,86,read,1.939555,1,success,,"SELECT p.p_brand, COUNT(DISTINCT l.l_orderkey) AS order_count, SUM(l.l_quantity) AS total_qty, SUM(l.l_extendedprice * ("
+analytical_queries.sql,87,read,1.685825,7,success,,"SELECT l.l_shipmode, COUNT(*) AS late_shipments, AVG(l.l_discount) AS avg_discount FROM lineitem l WHERE l.l_commitdate "
+analytical_queries.sql,88,read,1.681037,7,success,,"SELECT l.l_shipmode, COUNT(*) AS late_shipments, AVG(l.l_discount) AS avg_discount FROM lineitem l WHERE l.l_commitdate "
+analytical_queries.sql,89,read,1.734348,7,success,,"SELECT l.l_shipmode, COUNT(*) AS late_shipments, AVG(l.l_discount) AS avg_discount FROM lineitem l WHERE l.l_commitdate "
+analytical_queries.sql,90,read,1.701938,7,success,,"SELECT l.l_shipmode, COUNT(*) AS late_shipments, AVG(l.l_discount) AS avg_discount FROM lineitem l WHERE l.l_commitdate "
+analytical_queries.sql,91,read,1.858561,7,success,,"SELECT l.l_shipmode, COUNT(*) AS late_shipments, AVG(l.l_discount) AS avg_discount FROM lineitem l WHERE l.l_commitdate "
+analytical_queries.sql,92,read,1.817038,7,success,,"SELECT l.l_shipmode, COUNT(*) AS late_shipments, AVG(l.l_discount) AS avg_discount FROM lineitem l WHERE l.l_commitdate "
+analytical_queries.sql,93,read,1.960570,7,success,,"SELECT l.l_shipmode, COUNT(*) AS late_shipments, AVG(l.l_discount) AS avg_discount FROM lineitem l WHERE l.l_commitdate "
+analytical_queries.sql,94,read,13.824317,20,success,,"SELECT o.o_orderkey, o.o_orderdate, SUM(l.l_extendedprice * (1 - l.l_discount)) AS revenue FROM orders o JOIN lineitem l"
+analytical_queries.sql,95,read,4.989939,5,success,,"SELECT o.o_orderpriority, AVG(t.line_count) AS avg_line_count FROM orders o JOIN ( SELECT l_orderkey, COUNT(*) AS line_c"
+analytical_queries.sql,96,read,0.010154,50004,success,,"SELECT c.c_custkey, c.c_name, c.c_mktsegment FROM customer c LEFT JOIN orders o ON c.c_custkey = o.o_custkey WHERE o.o_o"
+analytical_queries.sql,97,read,0.016048,25,success,,"SELECT n.n_name, COUNT(*) AS supplier_count FROM nation n JOIN supplier s ON n.n_nationkey = s.s_nationkey GROUP BY n.n_"
+analytical_queries.sql,98,read,3.207674,3,success,,"SELECT l.l_returnflag, SUM(l.l_extendedprice) AS gross_value, SUM(l.l_extendedprice * (1 - l.l_discount)) AS net_value F"
+analytical_queries.sql,99,read,0.211060,5,success,,"SELECT r.r_name, AVG(c.c_acctbal) AS avg_acctbal FROM region r JOIN nation n ON r.r_regionkey = n.n_regionkey JOIN custo"
+analytical_queries.sql,100,read,0.855753,50,success,,"SELECT p.p_size, MIN(ps.ps_supplycost) AS min_supplycost, AVG(ps.ps_supplycost) AS avg_supplycost FROM part p JOIN parts"
+analytical_queries.sql,101,read,3.718390,2,success,,"SELECT l.l_linestatus, COUNT(*) AS line_count, SUM(l.l_quantity) AS total_qty, SUM(l.l_extendedprice * (1 - l.l_discount"
+read_only_queries.sql,1,read,0.010272,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1001"
+read_only_queries.sql,2,read,0.000763,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1002"
+read_only_queries.sql,3,read,0.000299,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1003"
+read_only_queries.sql,4,read,0.000264,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1004"
+read_only_queries.sql,5,read,0.000258,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1005"
+read_only_queries.sql,6,read,0.000364,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1006"
+read_only_queries.sql,7,read,0.000239,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1007"
+read_only_queries.sql,8,read,0.000249,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1008"
+read_only_queries.sql,9,read,0.000284,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1009"
+read_only_queries.sql,10,read,0.000361,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1010"
+read_only_queries.sql,11,read,0.000265,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1011"
+read_only_queries.sql,12,read,0.000226,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1012"
+read_only_queries.sql,13,read,0.000325,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1013"
+read_only_queries.sql,14,read,0.000282,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1014"
+read_only_queries.sql,15,read,0.000262,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1015"
+read_only_queries.sql,16,read,0.000280,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1016"
+read_only_queries.sql,17,read,0.000252,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1017"
+read_only_queries.sql,18,read,0.000309,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1018"
+read_only_queries.sql,19,read,0.000219,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1019"
+read_only_queries.sql,20,read,0.000208,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1020"
+read_only_queries.sql,21,read,0.000217,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1021"
+read_only_queries.sql,22,read,0.000212,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1022"
+read_only_queries.sql,23,read,0.000221,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1023"
+read_only_queries.sql,24,read,0.000211,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1024"
+read_only_queries.sql,25,read,0.000216,1,success,,"SELECT c_custkey, c_name, c_address, c_phone, c_acctbal, c_mktsegment FROM customer WHERE c_custkey = 1025"
+read_only_queries.sql,26,read,0.000393,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,27,read,0.001056,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,28,read,0.000236,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,29,read,0.004068,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,30,read,0.000363,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,31,read,0.001077,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,32,read,0.000316,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,33,read,0.000315,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,34,read,0.001322,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,35,read,0.000212,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,36,read,0.000435,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,37,read,0.000282,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,38,read,0.000251,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,39,read,0.000208,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,40,read,0.000252,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,41,read,0.002834,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,42,read,0.000235,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,43,read,0.000207,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,44,read,0.000204,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,45,read,0.000209,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,46,read,0.000168,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,47,read,0.000186,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,48,read,0.000239,0,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,49,read,0.000261,1,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,50,read,0.000233,1,success,,"SELECT o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority FROM orders WHERE o_orderkey = 5"
+read_only_queries.sql,51,read,0.000574,1,success,,"SELECT s_suppkey, s_name, s_address, s_phone, s_acctbal FROM supplier WHERE s_suppkey = 201"
+read_only_queries.sql,52,read,0.000219,1,success,,"SELECT s_suppkey, s_name, s_address, s_phone, s_acctbal FROM supplier WHERE s_suppkey = 202"
+read_only_queries.sql,53,read,0.000248,1,success,,"SELECT s_suppkey, s_name, s_address, s_phone, s_acctbal FROM supplier WHERE s_suppkey = 203"
+read_only_queries.sql,54,read,0.000269,1,success,,"SELECT s_suppkey, s_name, s_address, s_phone, s_acctbal FROM supplier WHERE s_suppkey = 204"
+read_only_queries.sql,55,read,0.000226,1,success,,"SELECT s_suppkey, s_name, s_address, s_phone, s_acctbal FROM supplier WHERE s_suppkey = 205"
+read_only_queries.sql,56,read,0.000273,1,success,,"SELECT s_suppkey, s_name, s_address, s_phone, s_acctbal FROM supplier WHERE s_suppkey = 206"
+read_only_queries.sql,57,read,0.000211,1,success,,"SELECT s_suppkey, s_name, s_address, s_phone, s_acctbal FROM supplier WHERE s_suppkey = 207"
+read_only_queries.sql,58,read,0.000284,1,success,,"SELECT s_suppkey, s_name, s_address, s_phone, s_acctbal FROM supplier WHERE s_suppkey = 208"
+read_only_queries.sql,59,read,0.000205,1,success,,"SELECT s_suppkey, s_name, s_address, s_phone, s_acctbal FROM supplier WHERE s_suppkey = 209"
+read_only_queries.sql,60,read,0.000224,1,success,,"SELECT s_suppkey, s_name, s_address, s_phone, s_acctbal FROM supplier WHERE s_suppkey = 210"
+read_only_queries.sql,61,read,0.000737,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3001"
+read_only_queries.sql,62,read,0.000272,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3002"
+read_only_queries.sql,63,read,0.000220,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3003"
+read_only_queries.sql,64,read,0.000189,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3004"
+read_only_queries.sql,65,read,0.000639,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3005"
+read_only_queries.sql,66,read,0.000817,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3006"
+read_only_queries.sql,67,read,0.000364,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3007"
+read_only_queries.sql,68,read,0.000232,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3008"
+read_only_queries.sql,69,read,0.000224,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3009"
+read_only_queries.sql,70,read,0.000261,1,success,,"SELECT p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice FROM part WHERE p_partkey = 3010"
+read_only_queries.sql,71,read,0.077242,5999,success,,"SELECT c.c_custkey, c.c_name, n.n_name FROM customer c JOIN nation n ON c.c_nationkey = n.n_nationkey WHERE n.n_name = '"
+read_only_queries.sql,72,read,0.014431,6020,success,,"SELECT c.c_custkey, c.c_name, n.n_name FROM customer c JOIN nation n ON c.c_nationkey = n.n_nationkey WHERE n.n_name = '"
+read_only_queries.sql,73,read,0.013957,6100,success,,"SELECT c.c_custkey, c.c_name, n.n_name FROM customer c JOIN nation n ON c.c_nationkey = n.n_nationkey WHERE n.n_name = '"
+read_only_queries.sql,74,read,0.008036,5948,success,,"SELECT c.c_custkey, c.c_name, n.n_name FROM customer c JOIN nation n ON c.c_nationkey = n.n_nationkey WHERE n.n_name = '"
+read_only_queries.sql,75,read,0.009384,5983,success,,"SELECT c.c_custkey, c.c_name, n.n_name FROM customer c JOIN nation n ON c.c_nationkey = n.n_nationkey WHERE n.n_name = '"
+read_only_queries.sql,76,read,0.012563,1955,success,,"SELECT s.s_suppkey, s.s_name, r.r_name FROM supplier s JOIN nation n ON s.s_nationkey = n.n_nationkey JOIN region r ON n"
+read_only_queries.sql,77,read,0.002173,2036,success,,"SELECT s.s_suppkey, s.s_name, r.r_name FROM supplier s JOIN nation n ON s.s_nationkey = n.n_nationkey JOIN region r ON n"
+read_only_queries.sql,78,read,0.002367,2003,success,,"SELECT s.s_suppkey, s.s_name, r.r_name FROM supplier s JOIN nation n ON s.s_nationkey = n.n_nationkey JOIN region r ON n"
+read_only_queries.sql,79,read,0.002037,1987,success,,"SELECT s.s_suppkey, s.s_name, r.r_name FROM supplier s JOIN nation n ON s.s_nationkey = n.n_nationkey JOIN region r ON n"
+read_only_queries.sql,80,read,0.002382,2019,success,,"SELECT s.s_suppkey, s.s_name, r.r_name FROM supplier s JOIN nation n ON s.s_nationkey = n.n_nationkey JOIN region r ON n"
+read_only_queries.sql,81,read,1.530180,1,success,,SELECT COUNT(*) AS line_count FROM lineitem WHERE l_shipmode = 'AIR'
+read_only_queries.sql,82,read,1.669007,1,success,,SELECT COUNT(*) AS line_count FROM lineitem WHERE l_shipmode = 'AIR REG'
+read_only_queries.sql,83,read,1.353524,1,success,,SELECT COUNT(*) AS line_count FROM lineitem WHERE l_shipmode = 'MAIL'
+read_only_queries.sql,84,read,1.219506,1,success,,SELECT COUNT(*) AS line_count FROM lineitem WHERE l_shipmode = 'RAIL'
+read_only_queries.sql,85,read,1.180760,1,success,,SELECT COUNT(*) AS line_count FROM lineitem WHERE l_shipmode = 'SHIP'
+read_only_queries.sql,86,read,1.251127,1,success,,SELECT COUNT(*) AS line_count FROM lineitem WHERE l_shipmode = 'TRUCK'
+read_only_queries.sql,87,read,1.199391,1,success,,SELECT COUNT(*) AS line_count FROM lineitem WHERE l_shipmode = 'FOB'
+read_only_queries.sql,88,read,0.107825,29752,success,,"SELECT c_custkey, c_name, c_acctbal FROM customer WHERE c_mktsegment = 'AUTOMOBILE' ORDER BY c_acctbal DESC, c_custkey"
+read_only_queries.sql,89,read,0.040541,30142,success,,"SELECT c_custkey, c_name, c_acctbal FROM customer WHERE c_mktsegment = 'BUILDING' ORDER BY c_acctbal DESC, c_custkey"
+read_only_queries.sql,90,read,0.034627,29968,success,,"SELECT c_custkey, c_name, c_acctbal FROM customer WHERE c_mktsegment = 'FURNITURE' ORDER BY c_acctbal DESC, c_custkey"
+read_only_queries.sql,91,read,0.034598,30189,success,,"SELECT c_custkey, c_name, c_acctbal FROM customer WHERE c_mktsegment = 'HOUSEHOLD' ORDER BY c_acctbal DESC, c_custkey"
+read_only_queries.sql,92,read,0.033298,29949,success,,"SELECT c_custkey, c_name, c_acctbal FROM customer WHERE c_mktsegment = 'MACHINERY' ORDER BY c_acctbal DESC, c_custkey"
+read_only_queries.sql,93,read,0.005473,9,success,,"SELECT o_orderkey, o_orderdate, o_totalprice FROM orders WHERE o_custkey = 1001 ORDER BY o_orderdate DESC"
+read_only_queries.sql,94,read,0.000322,0,success,,"SELECT l_linenumber, l_partkey, l_suppkey, l_quantity, l_extendedprice FROM lineitem WHERE l_orderkey = 5001 ORDER BY l_"
+read_only_queries.sql,95,read,0.000518,4,success,,"SELECT ps_suppkey, ps_availqty, ps_supplycost FROM partsupp WHERE ps_partkey = 3001 ORDER BY ps_supplycost"
+read_only_queries.sql,96,read,0.062553,5055,success,,"SELECT p_partkey, p_name, p_brand, p_retailprice FROM part WHERE p_container = 'SM BOX' ORDER BY p_retailprice DESC"
+read_only_queries.sql,97,read,0.034959,1310,success,,"SELECT p_partkey, p_name, p_size, p_retailprice FROM part WHERE p_type = 'PROMO POLISHED COPPER' ORDER BY p_size, p_part"
+read_only_queries.sql,98,read,0.794017,300343,success,,"SELECT o_orderkey, o_custkey, o_totalprice FROM orders WHERE o_orderpriority = '1-URGENT' ORDER BY o_totalprice DESC"
+read_only_queries.sql,99,read,0.069793,13692,success,,"SELECT c_custkey, c_name, c_acctbal FROM customer WHERE c_acctbal < 0 ORDER BY c_acctbal"
+read_only_queries.sql,100,read,0.001379,2957363,success,,"SELECT l_orderkey, l_linenumber, l_returnflag, l_linestatus FROM lineitem WHERE l_returnflag <> 'N' ORDER BY l_orderkey,"
+transactional_queries.sql,1,other,0.005563,0,success,,BEGIN
+transactional_queries.sql,2,write,0.024608,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,3,other,0.015030,0,success,,COMMIT
+transactional_queries.sql,4,other,0.000293,0,success,,BEGIN
+transactional_queries.sql,5,write,0.002254,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,6,other,0.002581,0,success,,COMMIT
+transactional_queries.sql,7,other,0.000223,0,success,,BEGIN
+transactional_queries.sql,8,write,0.000294,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,9,other,0.002390,0,success,,COMMIT
+transactional_queries.sql,10,other,0.000208,0,success,,BEGIN
+transactional_queries.sql,11,write,0.000487,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,12,other,0.002528,0,success,,COMMIT
+transactional_queries.sql,13,other,0.000204,0,success,,BEGIN
+transactional_queries.sql,14,write,0.000629,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,15,other,0.001059,0,success,,COMMIT
+transactional_queries.sql,16,other,0.000164,0,success,,BEGIN
+transactional_queries.sql,17,write,0.001303,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,18,other,0.000795,0,success,,COMMIT
+transactional_queries.sql,19,other,0.000174,0,success,,BEGIN
+transactional_queries.sql,20,write,0.000488,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,21,other,0.000898,0,success,,COMMIT
+transactional_queries.sql,22,other,0.000146,0,success,,BEGIN
+transactional_queries.sql,23,write,0.000226,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,24,other,0.001731,0,success,,COMMIT
+transactional_queries.sql,25,other,0.000148,0,success,,BEGIN
+transactional_queries.sql,26,write,0.000236,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,27,other,0.002176,0,success,,COMMIT
+transactional_queries.sql,28,other,0.000206,0,success,,BEGIN
+transactional_queries.sql,29,write,0.000241,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,30,other,0.001107,0,success,,COMMIT
+transactional_queries.sql,31,other,0.000163,0,success,,BEGIN
+transactional_queries.sql,32,write,0.000202,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,33,other,0.000887,0,success,,COMMIT
+transactional_queries.sql,34,other,0.000138,0,success,,BEGIN
+transactional_queries.sql,35,write,0.000757,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,36,other,0.001621,0,success,,COMMIT
+transactional_queries.sql,37,other,0.000219,0,success,,BEGIN
+transactional_queries.sql,38,write,0.000233,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,39,other,0.000736,0,success,,COMMIT
+transactional_queries.sql,40,other,0.000135,0,success,,BEGIN
+transactional_queries.sql,41,write,0.000218,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,42,other,0.002062,0,success,,COMMIT
+transactional_queries.sql,43,other,0.000136,0,success,,BEGIN
+transactional_queries.sql,44,write,0.000218,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,45,other,0.000895,0,success,,COMMIT
+transactional_queries.sql,46,other,0.000184,0,success,,BEGIN
+transactional_queries.sql,47,write,0.000225,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,48,other,0.001704,0,success,,COMMIT
+transactional_queries.sql,49,other,0.000157,0,success,,BEGIN
+transactional_queries.sql,50,write,0.001366,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,51,other,0.001453,0,success,,COMMIT
+transactional_queries.sql,52,other,0.000751,0,success,,BEGIN
+transactional_queries.sql,53,write,0.000441,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,54,other,0.001412,0,success,,COMMIT
+transactional_queries.sql,55,other,0.000180,0,success,,BEGIN
+transactional_queries.sql,56,write,0.000212,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,57,other,0.001299,0,success,,COMMIT
+transactional_queries.sql,58,other,0.000153,0,success,,BEGIN
+transactional_queries.sql,59,write,0.000344,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,60,other,0.001252,0,success,,COMMIT
+transactional_queries.sql,61,other,0.000147,0,success,,BEGIN
+transactional_queries.sql,62,error,,0,failed,"1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'INSERT INTO lineitem (
+    l_orderkey, l_partkey, l_suppkey, l_linenumber, l_qua' at line 7","INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,63,other,0.000147,0,success,,BEGIN
+transactional_queries.sql,64,write,0.002841,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,65,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,66,other,0.000205,0,success,,COMMIT
+transactional_queries.sql,67,other,0.000158,0,success,,BEGIN
+transactional_queries.sql,68,write,0.000219,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,69,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,70,other,0.000131,0,success,,COMMIT
+transactional_queries.sql,71,other,0.000141,0,success,,BEGIN
+transactional_queries.sql,72,write,0.000166,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,73,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,74,other,0.000145,0,success,,COMMIT
+transactional_queries.sql,75,other,0.000141,0,success,,BEGIN
+transactional_queries.sql,76,write,0.000635,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,77,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,78,other,0.000167,0,success,,COMMIT
+transactional_queries.sql,79,other,0.000147,0,success,,BEGIN
+transactional_queries.sql,80,write,0.000208,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,81,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,82,other,0.000144,0,success,,COMMIT
+transactional_queries.sql,83,other,0.000151,0,success,,BEGIN
+transactional_queries.sql,84,write,0.000199,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,85,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,86,other,0.000145,0,success,,COMMIT
+transactional_queries.sql,87,other,0.000126,0,success,,BEGIN
+transactional_queries.sql,88,write,0.000586,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,89,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,90,other,0.000133,0,success,,COMMIT
+transactional_queries.sql,91,other,0.000117,0,success,,BEGIN
+transactional_queries.sql,92,write,0.000175,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,93,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,94,other,0.000177,0,success,,COMMIT
+transactional_queries.sql,95,other,0.000166,0,success,,BEGIN
+transactional_queries.sql,96,write,0.000187,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,97,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,98,other,0.000167,0,success,,COMMIT
+transactional_queries.sql,99,other,0.000146,0,success,,BEGIN
+transactional_queries.sql,100,write,0.000170,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,101,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,102,other,0.000158,0,success,,COMMIT
+transactional_queries.sql,103,other,0.000167,0,success,,BEGIN
+transactional_queries.sql,104,write,0.000215,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,105,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,106,other,0.000145,0,success,,COMMIT
+transactional_queries.sql,107,other,0.000163,0,success,,BEGIN
+transactional_queries.sql,108,write,0.000200,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,109,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,110,other,0.000194,0,success,,COMMIT
+transactional_queries.sql,111,other,0.000178,0,success,,BEGIN
+transactional_queries.sql,112,write,0.000192,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,113,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,114,other,0.000158,0,success,,COMMIT
+transactional_queries.sql,115,other,0.000142,0,success,,BEGIN
+transactional_queries.sql,116,write,0.000179,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,117,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,118,other,0.000132,0,success,,COMMIT
+transactional_queries.sql,119,other,0.000167,0,success,,BEGIN
+transactional_queries.sql,120,write,0.000180,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,121,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,122,other,0.000150,0,success,,COMMIT
+transactional_queries.sql,123,other,0.000144,0,success,,BEGIN
+transactional_queries.sql,124,write,0.000188,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,125,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,126,other,0.000165,0,success,,COMMIT
+transactional_queries.sql,127,other,0.000124,0,success,,BEGIN
+transactional_queries.sql,128,write,0.000210,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,129,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,130,other,0.000165,0,success,,COMMIT
+transactional_queries.sql,131,other,0.000143,0,success,,BEGIN
+transactional_queries.sql,132,write,0.000601,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,133,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,134,other,0.000151,0,success,,COMMIT
+transactional_queries.sql,135,other,0.000158,0,success,,BEGIN
+transactional_queries.sql,136,write,0.000197,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,137,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,138,other,0.000165,0,success,,COMMIT
+transactional_queries.sql,139,other,0.000438,0,success,,BEGIN
+transactional_queries.sql,140,write,0.005628,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 15.00 WHERE c_custkey = 1001
+transactional_queries.sql,141,write,0.000287,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 5.00 WHERE o_orderkey = 5001"
+transactional_queries.sql,142,other,0.000659,0,success,,COMMIT
+transactional_queries.sql,143,other,0.000121,0,success,,BEGIN
+transactional_queries.sql,144,write,0.003764,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 16.00 WHERE c_custkey = 1002
+transactional_queries.sql,145,write,0.000213,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 6.00 WHERE o_orderkey = 5002"
+transactional_queries.sql,146,other,0.001468,0,success,,COMMIT
+transactional_queries.sql,147,other,0.000174,0,success,,BEGIN
+transactional_queries.sql,148,write,0.000270,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 17.00 WHERE c_custkey = 1003
+transactional_queries.sql,149,write,0.000163,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 7.00 WHERE o_orderkey = 5003"
+transactional_queries.sql,150,other,0.001926,0,success,,COMMIT
+transactional_queries.sql,151,other,0.000143,0,success,,BEGIN
+transactional_queries.sql,152,write,0.001283,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 18.00 WHERE c_custkey = 1004
+transactional_queries.sql,153,write,0.000487,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 8.00 WHERE o_orderkey = 5004"
+transactional_queries.sql,154,other,0.001177,0,success,,COMMIT
+transactional_queries.sql,155,other,0.000780,0,success,,BEGIN
+transactional_queries.sql,156,write,0.000634,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 19.00 WHERE c_custkey = 1005
+transactional_queries.sql,157,write,0.000182,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 9.00 WHERE o_orderkey = 5005"
+transactional_queries.sql,158,other,0.001150,0,success,,COMMIT
+transactional_queries.sql,159,other,0.000157,0,success,,BEGIN
+transactional_queries.sql,160,write,0.000566,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 20.00 WHERE c_custkey = 1006
+transactional_queries.sql,161,write,0.000166,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 10.00 WHERE o_orderkey = 5006"
+transactional_queries.sql,162,other,0.001178,0,success,,COMMIT
+transactional_queries.sql,163,other,0.000135,0,success,,BEGIN
+transactional_queries.sql,164,write,0.000202,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 21.00 WHERE c_custkey = 1007
+transactional_queries.sql,165,write,0.000152,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 11.00 WHERE o_orderkey = 5007"
+transactional_queries.sql,166,other,0.001036,0,success,,COMMIT
+transactional_queries.sql,167,other,0.000152,0,success,,BEGIN
+transactional_queries.sql,168,write,0.001172,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 22.00 WHERE c_custkey = 1008
+transactional_queries.sql,169,write,0.000221,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 12.00 WHERE o_orderkey = 5008"
+transactional_queries.sql,170,other,0.000663,0,success,,COMMIT
+transactional_queries.sql,171,other,0.000147,0,success,,BEGIN
+transactional_queries.sql,172,write,0.000219,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 23.00 WHERE c_custkey = 1009
+transactional_queries.sql,173,write,0.000154,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 13.00 WHERE o_orderkey = 5009"
+transactional_queries.sql,174,other,0.001024,0,success,,COMMIT
+transactional_queries.sql,175,other,0.000140,0,success,,BEGIN
+transactional_queries.sql,176,write,0.000182,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 24.00 WHERE c_custkey = 1010
+transactional_queries.sql,177,write,0.000162,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 14.00 WHERE o_orderkey = 5010"
+transactional_queries.sql,178,other,0.001117,0,success,,COMMIT
+transactional_queries.sql,179,other,0.000420,0,success,,BEGIN
+transactional_queries.sql,180,write,0.000215,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 25.00 WHERE c_custkey = 1011
+transactional_queries.sql,181,write,0.000429,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 15.00 WHERE o_orderkey = 5011"
+transactional_queries.sql,182,other,0.000933,0,success,,COMMIT
+transactional_queries.sql,183,other,0.000181,0,success,,BEGIN
+transactional_queries.sql,184,write,0.000549,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 26.00 WHERE c_custkey = 1012
+transactional_queries.sql,185,write,0.000169,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 16.00 WHERE o_orderkey = 5012"
+transactional_queries.sql,186,other,0.001809,0,success,,COMMIT
+transactional_queries.sql,187,other,0.000185,0,success,,BEGIN
+transactional_queries.sql,188,write,0.000478,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 27.00 WHERE c_custkey = 1013
+transactional_queries.sql,189,write,0.000167,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 17.00 WHERE o_orderkey = 5013"
+transactional_queries.sql,190,other,0.001525,0,success,,COMMIT
+transactional_queries.sql,191,other,0.000152,0,success,,BEGIN
+transactional_queries.sql,192,write,0.000222,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 28.00 WHERE c_custkey = 1014
+transactional_queries.sql,193,write,0.000197,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 18.00 WHERE o_orderkey = 5014"
+transactional_queries.sql,194,other,0.001110,0,success,,COMMIT
+transactional_queries.sql,195,other,0.000171,0,success,,BEGIN
+transactional_queries.sql,196,write,0.000226,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 29.00 WHERE c_custkey = 1015
+transactional_queries.sql,197,write,0.000955,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 19.00 WHERE o_orderkey = 5015"
+transactional_queries.sql,198,other,0.001904,0,success,,COMMIT
+transactional_queries.sql,199,other,0.000164,0,success,,BEGIN
+transactional_queries.sql,200,write,0.001072,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 30.00 WHERE c_custkey = 1016
+transactional_queries.sql,201,write,0.000201,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 20.00 WHERE o_orderkey = 5016"
+transactional_queries.sql,202,other,0.001727,0,success,,COMMIT
+transactional_queries.sql,203,other,0.000165,0,success,,BEGIN
+transactional_queries.sql,204,write,0.001619,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 31.00 WHERE c_custkey = 1017
+transactional_queries.sql,205,write,0.000191,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 21.00 WHERE o_orderkey = 5017"
+transactional_queries.sql,206,other,0.000838,0,success,,COMMIT
+transactional_queries.sql,207,other,0.000163,0,success,,BEGIN
+transactional_queries.sql,208,write,0.000204,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 32.00 WHERE c_custkey = 1018
+transactional_queries.sql,209,write,0.000180,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 22.00 WHERE o_orderkey = 5018"
+transactional_queries.sql,210,other,0.001401,0,success,,COMMIT
+transactional_queries.sql,211,other,0.000166,0,success,,BEGIN
+transactional_queries.sql,212,write,0.000207,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 33.00 WHERE c_custkey = 1019
+transactional_queries.sql,213,write,0.000208,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 23.00 WHERE o_orderkey = 5019"
+transactional_queries.sql,214,other,0.000696,0,success,,COMMIT
+transactional_queries.sql,215,other,0.000143,0,success,,BEGIN
+transactional_queries.sql,216,write,0.000171,1,success,,UPDATE customer SET c_acctbal = c_acctbal + 34.00 WHERE c_custkey = 1020
+transactional_queries.sql,217,write,0.000516,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_totalprice = o_totalprice + 24.00 WHERE o_orderkey = 5020"
+transactional_queries.sql,218,other,0.001963,0,success,,COMMIT
+transactional_queries.sql,219,other,0.000159,0,success,,BEGIN
+transactional_queries.sql,220,write,0.000384,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600001, 'Supp"
+transactional_queries.sql,221,write,0.001438,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,222,write,0.000612,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500001, 600001, 100, 40"
+transactional_queries.sql,223,other,0.000960,0,success,,COMMIT
+transactional_queries.sql,224,other,0.000137,0,success,,BEGIN
+transactional_queries.sql,225,write,0.000201,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600002, 'Supp"
+transactional_queries.sql,226,write,0.000226,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,227,write,0.000217,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500002, 600002, 110, 42"
+transactional_queries.sql,228,other,0.001183,0,success,,COMMIT
+transactional_queries.sql,229,other,0.000951,0,success,,BEGIN
+transactional_queries.sql,230,write,0.000194,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600003, 'Supp"
+transactional_queries.sql,231,write,0.000855,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,232,write,0.000166,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500003, 600003, 120, 44"
+transactional_queries.sql,233,other,0.001074,0,success,,COMMIT
+transactional_queries.sql,234,other,0.000208,0,success,,BEGIN
+transactional_queries.sql,235,write,0.000529,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600004, 'Supp"
+transactional_queries.sql,236,write,0.000154,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,237,write,0.000809,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500004, 600004, 130, 46"
+transactional_queries.sql,238,other,0.001399,0,success,,COMMIT
+transactional_queries.sql,239,other,0.000161,0,success,,BEGIN
+transactional_queries.sql,240,write,0.000615,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600005, 'Supp"
+transactional_queries.sql,241,write,0.000166,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,242,write,0.000168,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500005, 600005, 140, 48"
+transactional_queries.sql,243,other,0.001239,0,success,,COMMIT
+transactional_queries.sql,244,other,0.000368,0,success,,BEGIN
+transactional_queries.sql,245,write,0.000562,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600006, 'Supp"
+transactional_queries.sql,246,write,0.000591,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,247,write,0.000190,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500006, 600006, 150, 50"
+transactional_queries.sql,248,other,0.000756,0,success,,COMMIT
+transactional_queries.sql,249,other,0.000140,0,success,,BEGIN
+transactional_queries.sql,250,write,0.000521,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600007, 'Supp"
+transactional_queries.sql,251,write,0.000193,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,252,write,0.000163,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500007, 600007, 160, 52"
+transactional_queries.sql,253,other,0.002262,0,success,,COMMIT
+transactional_queries.sql,254,other,0.000204,0,success,,BEGIN
+transactional_queries.sql,255,write,0.000237,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600008, 'Supp"
+transactional_queries.sql,256,write,0.000674,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,257,write,0.008683,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500008, 600008, 170, 54"
+transactional_queries.sql,258,other,0.008865,0,success,,COMMIT
+transactional_queries.sql,259,other,0.002460,0,success,,BEGIN
+transactional_queries.sql,260,write,0.001295,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600009, 'Supp"
+transactional_queries.sql,261,write,0.000832,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,262,write,0.003276,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500009, 600009, 180, 56"
+transactional_queries.sql,263,other,0.015648,0,success,,COMMIT
+transactional_queries.sql,264,other,0.000507,0,success,,BEGIN
+transactional_queries.sql,265,write,0.004598,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600010, 'Supp"
+transactional_queries.sql,266,write,0.004672,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,267,write,0.001646,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500010, 600010, 190, 58"
+transactional_queries.sql,268,other,0.035453,0,success,,COMMIT
+transactional_queries.sql,269,other,0.001854,0,success,,BEGIN
+transactional_queries.sql,270,write,0.002347,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600011, 'Supp"
+transactional_queries.sql,271,write,0.003026,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,272,write,0.000827,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500011, 600011, 200, 60"
+transactional_queries.sql,273,other,0.001600,0,success,,COMMIT
+transactional_queries.sql,274,other,0.000280,0,success,,BEGIN
+transactional_queries.sql,275,write,0.000329,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600012, 'Supp"
+transactional_queries.sql,276,write,0.000264,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,277,write,0.000182,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500012, 600012, 210, 62"
+transactional_queries.sql,278,other,0.000929,0,success,,COMMIT
+transactional_queries.sql,279,other,0.000173,0,success,,BEGIN
+transactional_queries.sql,280,write,0.000589,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600013, 'Supp"
+transactional_queries.sql,281,write,0.000189,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,282,write,0.000224,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500013, 600013, 220, 64"
+transactional_queries.sql,283,other,0.001135,0,success,,COMMIT
+transactional_queries.sql,284,other,0.000134,0,success,,BEGIN
+transactional_queries.sql,285,write,0.001165,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600014, 'Supp"
+transactional_queries.sql,286,write,0.000182,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,287,write,0.000525,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500014, 600014, 230, 66"
+transactional_queries.sql,288,other,0.002548,0,success,,COMMIT
+transactional_queries.sql,289,other,0.001054,0,success,,BEGIN
+transactional_queries.sql,290,write,0.001552,1,success,,"INSERT INTO supplier ( s_suppkey, s_name, s_address, s_nationkey, s_phone, s_acctbal, s_comment ) VALUES ( 600015, 'Supp"
+transactional_queries.sql,291,write,0.000489,1,success,,"INSERT INTO part ( p_partkey, p_name, p_mfgr, p_brand, p_type, p_size, p_container, p_retailprice, p_comment ) VALUES ( "
+transactional_queries.sql,292,write,0.000496,1,success,,"INSERT INTO partsupp ( ps_partkey, ps_suppkey, ps_availqty, ps_supplycost, ps_comment ) VALUES ( 500015, 600015, 240, 68"
+transactional_queries.sql,293,other,0.001681,0,success,,COMMIT
+transactional_queries.sql,294,other,0.000638,0,success,,BEGIN
+transactional_queries.sql,295,write,0.001954,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty - 2, ps_supplycost = ps_supplycost + 0.75 WHERE ps_partkey = 3001 AND ps_s"
+transactional_queries.sql,296,write,0.000706,1,success,,UPDATE supplier SET s_acctbal = s_acctbal + 10.00 WHERE s_suppkey = 201
+transactional_queries.sql,297,other,0.001585,0,success,,COMMIT
+transactional_queries.sql,298,other,0.000194,0,success,,BEGIN
+transactional_queries.sql,299,write,0.000281,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty - 3, ps_supplycost = ps_supplycost + 1.75 WHERE ps_partkey = 3002 AND ps_s"
+transactional_queries.sql,300,write,0.001076,1,success,,UPDATE supplier SET s_acctbal = s_acctbal + 11.00 WHERE s_suppkey = 202
+transactional_queries.sql,301,other,0.001405,0,success,,COMMIT
+transactional_queries.sql,302,other,0.000156,0,success,,BEGIN
+transactional_queries.sql,303,write,0.002371,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty - 4, ps_supplycost = ps_supplycost + 2.75 WHERE ps_partkey = 3003 AND ps_s"
+transactional_queries.sql,304,write,0.000551,1,success,,UPDATE supplier SET s_acctbal = s_acctbal + 12.00 WHERE s_suppkey = 203
+transactional_queries.sql,305,other,0.001668,0,success,,COMMIT
+transactional_queries.sql,306,other,0.000170,0,success,,BEGIN
+transactional_queries.sql,307,write,0.000217,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty - 5, ps_supplycost = ps_supplycost + 3.75 WHERE ps_partkey = 3004 AND ps_s"
+transactional_queries.sql,308,write,0.000491,1,success,,UPDATE supplier SET s_acctbal = s_acctbal + 13.00 WHERE s_suppkey = 204
+transactional_queries.sql,309,other,0.002454,0,success,,COMMIT
+transactional_queries.sql,310,other,0.000496,0,success,,BEGIN
+transactional_queries.sql,311,write,0.000229,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty - 6, ps_supplycost = ps_supplycost + 4.75 WHERE ps_partkey = 3005 AND ps_s"
+transactional_queries.sql,312,write,0.000579,1,success,,UPDATE supplier SET s_acctbal = s_acctbal + 14.00 WHERE s_suppkey = 205
+transactional_queries.sql,313,other,0.002241,0,success,,COMMIT
+transactional_queries.sql,314,other,0.000149,0,success,,BEGIN
+transactional_queries.sql,315,write,0.000410,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty - 7, ps_supplycost = ps_supplycost + 5.75 WHERE ps_partkey = 3006 AND ps_s"
+transactional_queries.sql,316,write,0.000423,1,success,,UPDATE supplier SET s_acctbal = s_acctbal + 15.00 WHERE s_suppkey = 206
+transactional_queries.sql,317,other,0.000744,0,success,,COMMIT
+transactional_queries.sql,318,other,0.000366,0,success,,BEGIN
+transactional_queries.sql,319,write,0.001288,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty - 8, ps_supplycost = ps_supplycost + 6.75 WHERE ps_partkey = 3007 AND ps_s"
+transactional_queries.sql,320,write,0.000228,1,success,,UPDATE supplier SET s_acctbal = s_acctbal + 16.00 WHERE s_suppkey = 207
+transactional_queries.sql,321,other,0.000913,0,success,,COMMIT
+transactional_queries.sql,322,other,0.000142,0,success,,BEGIN
+transactional_queries.sql,323,write,0.000428,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty - 9, ps_supplycost = ps_supplycost + 7.75 WHERE ps_partkey = 3008 AND ps_s"
+transactional_queries.sql,324,write,0.000191,1,success,,UPDATE supplier SET s_acctbal = s_acctbal + 17.00 WHERE s_suppkey = 208
+transactional_queries.sql,325,other,0.001813,0,success,,COMMIT
+transactional_queries.sql,326,other,0.000586,0,success,,BEGIN
+transactional_queries.sql,327,write,0.000222,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty - 10, ps_supplycost = ps_supplycost + 8.75 WHERE ps_partkey = 3009 AND ps_"
+transactional_queries.sql,328,write,0.000552,1,success,,UPDATE supplier SET s_acctbal = s_acctbal + 18.00 WHERE s_suppkey = 209
+transactional_queries.sql,329,other,0.000866,0,success,,COMMIT
+transactional_queries.sql,330,other,0.000150,0,success,,BEGIN
+transactional_queries.sql,331,write,0.000980,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty - 11, ps_supplycost = ps_supplycost + 9.75 WHERE ps_partkey = 3010 AND ps_"
+transactional_queries.sql,332,write,0.000512,1,success,,UPDATE supplier SET s_acctbal = s_acctbal + 19.00 WHERE s_suppkey = 210
+transactional_queries.sql,333,other,0.001755,0,success,,COMMIT
+transactional_queries.sql,334,other,0.000159,0,success,,BEGIN
+transactional_queries.sql,335,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,336,write,0.000223,0,success,,UPDATE orders SET o_totalprice = o_totalprice + 90.00 WHERE o_orderkey = 9300001
+transactional_queries.sql,337,other,0.000148,0,success,,COMMIT
+transactional_queries.sql,338,other,0.000181,0,success,,BEGIN
+transactional_queries.sql,339,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,340,write,0.000188,0,success,,UPDATE orders SET o_totalprice = o_totalprice + 100.00 WHERE o_orderkey = 9300002
+transactional_queries.sql,341,other,0.000412,0,success,,COMMIT
+transactional_queries.sql,342,other,0.000136,0,success,,BEGIN
+transactional_queries.sql,343,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,344,write,0.000167,0,success,,UPDATE orders SET o_totalprice = o_totalprice + 110.00 WHERE o_orderkey = 9300003
+transactional_queries.sql,345,other,0.000154,0,success,,COMMIT
+transactional_queries.sql,346,other,0.000540,0,success,,BEGIN
+transactional_queries.sql,347,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,348,write,0.000439,0,success,,UPDATE orders SET o_totalprice = o_totalprice + 120.00 WHERE o_orderkey = 9300004
+transactional_queries.sql,349,other,0.000136,0,success,,COMMIT
+transactional_queries.sql,350,other,0.000397,0,success,,BEGIN
+transactional_queries.sql,351,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,352,write,0.000551,0,success,,UPDATE orders SET o_totalprice = o_totalprice + 130.00 WHERE o_orderkey = 9300005
+transactional_queries.sql,353,other,0.000154,0,success,,COMMIT
+transactional_queries.sql,354,other,0.000146,0,success,,BEGIN
+transactional_queries.sql,355,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,356,write,0.000174,0,success,,UPDATE orders SET o_totalprice = o_totalprice + 140.00 WHERE o_orderkey = 9300006
+transactional_queries.sql,357,other,0.000149,0,success,,COMMIT
+transactional_queries.sql,358,other,0.000143,0,success,,BEGIN
+transactional_queries.sql,359,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,360,write,0.000547,0,success,,UPDATE orders SET o_totalprice = o_totalprice + 150.00 WHERE o_orderkey = 9300007
+transactional_queries.sql,361,other,0.000168,0,success,,COMMIT
+transactional_queries.sql,362,other,0.000556,0,success,,BEGIN
+transactional_queries.sql,363,write,0.000249,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,364,write,0.001690,1,success,,DELETE FROM orders WHERE o_orderkey = 9400001
+transactional_queries.sql,365,other,0.002570,0,success,,COMMIT
+transactional_queries.sql,366,other,0.000165,0,success,,BEGIN
+transactional_queries.sql,367,write,0.001217,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,368,write,0.000224,1,success,,DELETE FROM orders WHERE o_orderkey = 9400002
+transactional_queries.sql,369,other,0.001349,0,success,,COMMIT
+transactional_queries.sql,370,other,0.000148,0,success,,BEGIN
+transactional_queries.sql,371,write,0.000659,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,372,write,0.000197,1,success,,DELETE FROM orders WHERE o_orderkey = 9400003
+transactional_queries.sql,373,other,0.002220,0,success,,COMMIT
+transactional_queries.sql,374,other,0.000189,0,success,,BEGIN
+transactional_queries.sql,375,write,0.000225,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,376,write,0.000201,1,success,,DELETE FROM orders WHERE o_orderkey = 9400004
+transactional_queries.sql,377,other,0.001511,0,success,,COMMIT
+transactional_queries.sql,378,other,0.000483,0,success,,BEGIN
+transactional_queries.sql,379,write,0.000221,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,380,write,0.000178,1,success,,DELETE FROM orders WHERE o_orderkey = 9400005
+transactional_queries.sql,381,other,0.002253,0,success,,COMMIT
+transactional_queries.sql,382,other,0.000148,0,success,,BEGIN
+transactional_queries.sql,383,write,0.000477,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,384,write,0.000765,1,success,,DELETE FROM orders WHERE o_orderkey = 9400006
+transactional_queries.sql,385,other,0.003196,0,success,,COMMIT
+transactional_queries.sql,386,other,0.000149,0,success,,BEGIN
+transactional_queries.sql,387,write,0.000581,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,388,write,0.000224,1,success,,DELETE FROM orders WHERE o_orderkey = 9400007
+transactional_queries.sql,389,other,0.002241,0,success,,COMMIT
+transactional_queries.sql,390,other,0.000167,0,success,,BEGIN
+transactional_queries.sql,391,write,0.000227,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,392,write,0.000184,1,success,,DELETE FROM orders WHERE o_orderkey = 9400008
+transactional_queries.sql,393,other,0.001664,0,success,,COMMIT
+write_only_queries.sql,1,write,0.000250,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,2,write,0.000551,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,3,write,0.000168,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,4,write,0.000170,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,5,write,0.000170,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,6,write,0.000700,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,7,write,0.000450,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,8,write,0.000166,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,9,write,0.000158,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,10,write,0.000177,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,11,write,0.000150,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,12,write,0.000142,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,13,write,0.000137,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,14,write,0.000154,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,15,write,0.000163,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,16,write,0.001620,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,17,write,0.000477,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,18,write,0.019061,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,19,write,0.000311,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,20,write,0.001804,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,21,write,0.000191,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,22,write,0.000203,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,23,write,0.001460,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,24,write,0.000259,1,success,,"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,25,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`customer`, CONSTRAINT `customer_ibfk_1` FOREIGN KEY (`c_nationkey`) REFERENCES `nation` (`n_nationkey`))","INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+write_only_queries.sql,26,write,0.000660,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,27,write,0.000225,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,28,write,0.000193,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,29,write,0.000228,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,30,write,0.000199,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,31,write,0.000250,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,32,write,0.001402,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,33,write,0.001503,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,34,write,0.000209,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,35,write,0.000164,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,36,write,0.000198,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,37,write,0.000184,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,38,write,0.000156,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,39,write,0.000152,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,40,write,0.000220,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,41,write,0.000154,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,42,write,0.000144,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,43,write,0.000152,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,44,write,0.000142,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,45,write,0.001270,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+write_only_queries.sql,46,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,47,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,48,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,49,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,50,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,51,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,52,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,53,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,54,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,55,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,56,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,57,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,58,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,59,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,60,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_1` FOREIGN KEY (`l_orderkey`) REFERENCES `orders` (`o_orderkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+write_only_queries.sql,61,write,0.000605,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 25.00, c_mktsegment = 'BUILDING' WHERE c_custkey = 1001"
+write_only_queries.sql,62,write,0.000183,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 26.00, c_mktsegment = 'FURNITURE' WHERE c_custkey = 1002"
+write_only_queries.sql,63,write,0.000163,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 27.00, c_mktsegment = 'HOUSEHOLD' WHERE c_custkey = 1003"
+write_only_queries.sql,64,write,0.000172,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 28.00, c_mktsegment = 'MACHINERY' WHERE c_custkey = 1004"
+write_only_queries.sql,65,write,0.000170,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 29.00, c_mktsegment = 'AUTOMOBILE' WHERE c_custkey = 1005"
+write_only_queries.sql,66,write,0.000180,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 30.00, c_mktsegment = 'BUILDING' WHERE c_custkey = 1006"
+write_only_queries.sql,67,write,0.000141,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 31.00, c_mktsegment = 'FURNITURE' WHERE c_custkey = 1007"
+write_only_queries.sql,68,write,0.000162,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 32.00, c_mktsegment = 'HOUSEHOLD' WHERE c_custkey = 1008"
+write_only_queries.sql,69,write,0.000159,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 33.00, c_mktsegment = 'MACHINERY' WHERE c_custkey = 1009"
+write_only_queries.sql,70,write,0.000173,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 34.00, c_mktsegment = 'AUTOMOBILE' WHERE c_custkey = 1010"
+write_only_queries.sql,71,write,0.000182,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 35.00, c_mktsegment = 'BUILDING' WHERE c_custkey = 1011"
+write_only_queries.sql,72,write,0.000152,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 36.00, c_mktsegment = 'FURNITURE' WHERE c_custkey = 1012"
+write_only_queries.sql,73,write,0.000200,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 37.00, c_mktsegment = 'HOUSEHOLD' WHERE c_custkey = 1013"
+write_only_queries.sql,74,write,0.000484,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 38.00, c_mktsegment = 'MACHINERY' WHERE c_custkey = 1014"
+write_only_queries.sql,75,write,0.000353,1,success,,"UPDATE customer SET c_acctbal = c_acctbal + 39.00, c_mktsegment = 'AUTOMOBILE' WHERE c_custkey = 1015"
+write_only_queries.sql,76,write,0.000531,0,success,,"UPDATE orders SET o_orderstatus = 'O', o_orderpriority = '1-URGENT' WHERE o_orderkey = 5001"
+write_only_queries.sql,77,write,0.000717,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_orderpriority = '2-HIGH' WHERE o_orderkey = 5002"
+write_only_queries.sql,78,write,0.000168,0,success,,"UPDATE orders SET o_orderstatus = 'P', o_orderpriority = '3-MEDIUM' WHERE o_orderkey = 5003"
+write_only_queries.sql,79,write,0.000139,0,success,,"UPDATE orders SET o_orderstatus = 'O', o_orderpriority = '4-NOT SPECIFIED' WHERE o_orderkey = 5004"
+write_only_queries.sql,80,write,0.000140,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_orderpriority = '5-LOW' WHERE o_orderkey = 5005"
+write_only_queries.sql,81,write,0.000151,0,success,,"UPDATE orders SET o_orderstatus = 'P', o_orderpriority = '1-URGENT' WHERE o_orderkey = 5006"
+write_only_queries.sql,82,write,0.000499,0,success,,"UPDATE orders SET o_orderstatus = 'O', o_orderpriority = '2-HIGH' WHERE o_orderkey = 5007"
+write_only_queries.sql,83,write,0.000182,0,success,,"UPDATE orders SET o_orderstatus = 'F', o_orderpriority = '3-MEDIUM' WHERE o_orderkey = 5008"
+write_only_queries.sql,84,write,0.000151,0,success,,"UPDATE orders SET o_orderstatus = 'P', o_orderpriority = '4-NOT SPECIFIED' WHERE o_orderkey = 5009"
+write_only_queries.sql,85,write,0.000135,0,success,,"UPDATE orders SET o_orderstatus = 'O', o_orderpriority = '5-LOW' WHERE o_orderkey = 5010"
+write_only_queries.sql,86,write,0.000160,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty + 10, ps_supplycost = ps_supplycost + 1.50 WHERE ps_partkey = 3001 AND ps_"
+write_only_queries.sql,87,write,0.000175,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty + 11, ps_supplycost = ps_supplycost + 2.50 WHERE ps_partkey = 3002 AND ps_"
+write_only_queries.sql,88,write,0.000493,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty + 12, ps_supplycost = ps_supplycost + 3.50 WHERE ps_partkey = 3003 AND ps_"
+write_only_queries.sql,89,write,0.000165,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty + 13, ps_supplycost = ps_supplycost + 4.50 WHERE ps_partkey = 3004 AND ps_"
+write_only_queries.sql,90,write,0.000138,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty + 14, ps_supplycost = ps_supplycost + 5.50 WHERE ps_partkey = 3005 AND ps_"
+write_only_queries.sql,91,write,0.000147,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty + 15, ps_supplycost = ps_supplycost + 6.50 WHERE ps_partkey = 3006 AND ps_"
+write_only_queries.sql,92,write,0.001196,0,success,,"UPDATE partsupp SET ps_availqty = ps_availqty + 16, ps_supplycost = ps_supplycost + 7.50 WHERE ps_partkey = 3007 AND ps_"
+write_only_queries.sql,93,write,0.000168,0,success,,DELETE FROM customer WHERE c_custkey = 2000001
+write_only_queries.sql,94,write,0.000147,0,success,,DELETE FROM customer WHERE c_custkey = 2000002
+write_only_queries.sql,95,write,0.000130,0,success,,DELETE FROM orders WHERE o_orderkey = 9100001
+write_only_queries.sql,96,write,0.000169,0,success,,DELETE FROM orders WHERE o_orderkey = 9100002
+write_only_queries.sql,97,write,0.000174,0,success,,DELETE FROM lineitem WHERE l_orderkey = 9200001 AND l_linenumber = 1
+write_only_queries.sql,98,write,0.000879,0,success,,DELETE FROM lineitem WHERE l_orderkey = 9200002 AND l_linenumber = 1
+write_only_queries.sql,99,write,0.000141,0,success,,DELETE FROM partsupp WHERE ps_partkey = 3001 AND ps_suppkey = 201
+write_only_queries.sql,100,write,0.000822,0,success,,DELETE FROM partsupp WHERE ps_partkey = 3002 AND ps_suppkey = 202
