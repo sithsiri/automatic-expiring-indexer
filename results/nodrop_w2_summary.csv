@@ -1,0 +1,2 @@
+workload,total,success,fail,total_time,avg_time
+analytical_queries.sql,40,39,1,62.069542,1.551739

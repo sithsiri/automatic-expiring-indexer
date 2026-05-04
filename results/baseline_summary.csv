@@ -1,0 +1,4 @@
+analytical_queries.sql,101,100,1,393.988914,3.900880
+read_only_queries.sql,100,100,0,10.807281,0.108073
+transactional_queries.sql,393,366,27,0.352352,0.000897
+write_only_queries.sql,100,84,16,0.048295,0.000483

@@ -1,0 +1,41 @@
+workload_file,statement_number,type,latency,rows,status,error,preview
+read_only_queries.sql,100,read,0.002895,2957363,success,,"SELECT l_orderkey, l_linenumber, l_returnflag, l_linestatus FROM lineitem WHERE l_returnflag <> 'N' ORDER BY l_orderkey,"
+transactional_queries.sql,1,other,0.002488,0,success,,BEGIN
+transactional_queries.sql,2,error,,0,failed,1062 (23000): Duplicate entry '3000001' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,3,other,0.000373,0,success,,COMMIT
+transactional_queries.sql,4,other,0.000345,0,success,,BEGIN
+transactional_queries.sql,5,error,,0,failed,1062 (23000): Duplicate entry '3000002' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,6,other,0.000275,0,success,,COMMIT
+transactional_queries.sql,7,other,0.000277,0,success,,BEGIN
+transactional_queries.sql,8,error,,0,failed,1062 (23000): Duplicate entry '3000003' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,9,other,0.000277,0,success,,COMMIT
+transactional_queries.sql,10,other,0.000272,0,success,,BEGIN
+transactional_queries.sql,11,error,,0,failed,1062 (23000): Duplicate entry '3000004' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,12,other,0.000245,0,success,,COMMIT
+transactional_queries.sql,13,other,0.000337,0,success,,BEGIN
+transactional_queries.sql,14,error,,0,failed,1062 (23000): Duplicate entry '3000005' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,15,other,0.000323,0,success,,COMMIT
+transactional_queries.sql,16,other,0.000306,0,success,,BEGIN
+transactional_queries.sql,17,error,,0,failed,1062 (23000): Duplicate entry '3000006' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,18,other,0.000293,0,success,,COMMIT
+transactional_queries.sql,19,other,0.000291,0,success,,BEGIN
+transactional_queries.sql,20,error,,0,failed,1062 (23000): Duplicate entry '3000007' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,21,other,0.000297,0,success,,COMMIT
+transactional_queries.sql,22,other,0.000353,0,success,,BEGIN
+transactional_queries.sql,23,error,,0,failed,1062 (23000): Duplicate entry '3000008' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,24,other,0.000221,0,success,,COMMIT
+transactional_queries.sql,25,other,0.000209,0,success,,BEGIN
+transactional_queries.sql,26,error,,0,failed,1062 (23000): Duplicate entry '3000009' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,27,other,0.000244,0,success,,COMMIT
+transactional_queries.sql,28,other,0.000195,0,success,,BEGIN
+transactional_queries.sql,29,error,,0,failed,1062 (23000): Duplicate entry '3000010' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,30,other,0.000208,0,success,,COMMIT
+transactional_queries.sql,31,other,0.000200,0,success,,BEGIN
+transactional_queries.sql,32,error,,0,failed,1062 (23000): Duplicate entry '3000011' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,33,other,0.000194,0,success,,COMMIT
+transactional_queries.sql,34,other,0.000179,0,success,,BEGIN
+transactional_queries.sql,35,error,,0,failed,1062 (23000): Duplicate entry '3000012' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,36,other,0.000178,0,success,,COMMIT
+transactional_queries.sql,37,other,0.000186,0,success,,BEGIN
+transactional_queries.sql,38,error,,0,failed,1062 (23000): Duplicate entry '3000013' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,39,other,0.000194,0,success,,COMMIT

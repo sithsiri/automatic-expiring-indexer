@@ -1,0 +1,42 @@
+workload_file,statement_number,type,latency,rows,status,error,preview
+transactional_queries.sql,40,other,0.000302,0,success,,BEGIN
+transactional_queries.sql,41,error,,0,failed,1062 (23000): Duplicate entry '3000014' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,42,other,0.000300,0,success,,COMMIT
+transactional_queries.sql,43,other,0.000295,0,success,,BEGIN
+transactional_queries.sql,44,error,,0,failed,1062 (23000): Duplicate entry '3000015' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,45,other,0.000255,0,success,,COMMIT
+transactional_queries.sql,46,other,0.000248,0,success,,BEGIN
+transactional_queries.sql,47,error,,0,failed,1062 (23000): Duplicate entry '3000016' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,48,other,0.000238,0,success,,COMMIT
+transactional_queries.sql,49,other,0.000300,0,success,,BEGIN
+transactional_queries.sql,50,error,,0,failed,1062 (23000): Duplicate entry '3000017' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,51,other,0.000235,0,success,,COMMIT
+transactional_queries.sql,52,other,0.000270,0,success,,BEGIN
+transactional_queries.sql,53,error,,0,failed,1062 (23000): Duplicate entry '3000018' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,54,other,0.000287,0,success,,COMMIT
+transactional_queries.sql,55,other,0.000297,0,success,,BEGIN
+transactional_queries.sql,56,error,,0,failed,1062 (23000): Duplicate entry '3000019' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,57,other,0.000311,0,success,,COMMIT
+transactional_queries.sql,58,other,0.000342,0,success,,BEGIN
+transactional_queries.sql,59,error,,0,failed,1062 (23000): Duplicate entry '3000020' for key 'customer.PRIMARY',"INSERT INTO customer ( c_custkey, c_name, c_address, c_nationkey, c_phone, c_acctbal, c_mktsegment, c_comment ) VALUES ("
+transactional_queries.sql,60,other,0.000316,0,success,,COMMIT
+transactional_queries.sql,61,other,0.000298,0,success,,BEGIN
+transactional_queries.sql,62,error,,0,failed,"1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'INSERT INTO lineitem (
+    l_orderkey, l_partkey, l_suppkey, l_linenumber, l_qua' at line 7","INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,63,other,0.000291,0,success,,BEGIN
+transactional_queries.sql,64,write,0.001779,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,65,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,66,other,0.000304,0,success,,COMMIT
+transactional_queries.sql,67,other,0.000232,0,success,,BEGIN
+transactional_queries.sql,68,write,0.000577,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,69,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,70,other,0.000182,0,success,,COMMIT
+transactional_queries.sql,71,other,0.000169,0,success,,BEGIN
+transactional_queries.sql,72,write,0.000460,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,73,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,74,other,0.000167,0,success,,COMMIT
+transactional_queries.sql,75,other,0.000166,0,success,,BEGIN
+transactional_queries.sql,76,write,0.000300,1,success,,"INSERT INTO orders ( o_orderkey, o_custkey, o_orderstatus, o_totalprice, o_orderdate, o_orderpriority, o_clerk, o_shippr"
+transactional_queries.sql,77,error,,0,failed,"1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`tpch`.`lineitem`, CONSTRAINT `lineitem_ibfk_2` FOREIGN KEY (`l_partkey`, `l_suppkey`) REFERENCES `partsupp` (`ps_partkey`, `ps_suppkey`))","INSERT INTO lineitem ( l_orderkey, l_partkey, l_suppkey, l_linenumber, l_quantity, l_extendedprice, l_discount, l_tax, l"
+transactional_queries.sql,78,other,0.000174,0,success,,COMMIT
+transactional_queries.sql,79,other,0.000158,0,success,,BEGIN
